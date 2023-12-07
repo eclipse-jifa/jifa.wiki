@@ -1,0 +1,2000 @@
+ Metaspace       used 582728K, capacity 656254K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.88 sys=0.00, real=0.21 secs] 
+2021-08-25T11:28:13.426+0800: 114384.415: Total time for which application threads were stopped: 0.2143861 seconds, Stopping threads took: 0.0005029 seconds
+2021-08-25T11:28:14.432+0800: 114385.421: Total time for which application threads were stopped: 0.0062431 seconds, Stopping threads took: 0.0004985 seconds
+{Heap before GC invocations=5476 (full 798):
+ garbage-first heap   total 47251456K, used 9531679K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 832243K, capacity 953351K, committed 953600K, reserved 954368K
+2021-08-25T11:28:14.614+0800: 114385.603: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:   63718504 bytes,   63718504 total
+, 0.3051935 secs]
+   [Parallel Time: 282.0 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114385603.9, Avg: 114385603.9, Max: 114385604.0, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 19.2, Max: 281.8, Diff: 280.6, Sum: 306.7]
+      [Update RS (ms): Min: 0.0, Avg: 0.7, Max: 1.2, Diff: 1.2, Sum: 10.8]
+         [Processed Buffers: Min: 0, Avg: 16.2, Max: 52, Diff: 52, Sum: 259]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 2.0, Max: 2.6, Diff: 2.6, Sum: 31.4]
+      [Termination (ms): Min: 0.0, Avg: 260.0, Max: 277.4, Diff: 277.4, Sum: 4159.9]
+         [Termination Attempts: Min: 1, Avg: 2.2, Max: 4, Diff: 3, Sum: 35]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 281.8, Avg: 281.8, Max: 281.9, Diff: 0.1, Sum: 4509.1]
+      [GC Worker End (ms): Min: 114385885.8, Avg: 114385885.8, Max: 114385885.8, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 23.0 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.3 ms]
+      [Ref Enq: 0.1 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27520.0M) Survivors: 288.0M->160.0M Heap: 9308.3M(46144.0M)->7158.4M(46144.0M)]
+Heap after GC invocations=5477 (full 798):
+ garbage-first heap   total 47251456K, used 7330165K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 5 young (163840K), 5 survivors (163840K)
+ Metaspace       used 832243K, capacity 953351K, committed 953600K, reserved 954368K
+}
+ [Times: user=4.41 sys=0.01, real=0.31 secs] 
+2021-08-25T11:28:14.920+0800: 114385.909: Total time for which application threads were stopped: 0.3118160 seconds, Stopping threads took: 0.0005092 seconds
+2021-08-25T11:28:15.926+0800: 114386.915: Total time for which application threads were stopped: 0.0062624 seconds, Stopping threads took: 0.0005164 seconds
+2021-08-25T11:28:16.933+0800: 114387.922: Total time for which application threads were stopped: 0.0062140 seconds, Stopping threads took: 0.0004940 seconds
+{Heap before GC invocations=5477 (full 798):
+ garbage-first heap   total 47251456K, used 15784309K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 264 young (8650752K), 5 survivors (163840K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:28:19.521+0800: 114390.510: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:   76809160 bytes,   76809160 total
+- age   2:   53145640 bytes,  129954800 total
+, 0.3913704 secs]
+   [Parallel Time: 353.7 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114390605.7, Avg: 114390605.8, Max: 114390605.8, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 251.1, Avg: 251.2, Max: 251.4, Diff: 0.3, Sum: 4018.8]
+      [Update RS (ms): Min: 0.6, Avg: 1.7, Max: 2.4, Diff: 1.8, Sum: 27.4]
+         [Processed Buffers: Min: 1, Avg: 24.4, Max: 71, Diff: 70, Sum: 391]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.8]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 4.8, Avg: 5.6, Max: 6.8, Diff: 2.0, Sum: 89.9]
+      [Termination (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 1.3]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.8]
+      [GC Worker Total (ms): Min: 258.6, Avg: 258.7, Max: 258.8, Diff: 0.2, Sum: 4139.0]
+      [GC Worker End (ms): Min: 114390864.4, Avg: 114390864.4, Max: 114390864.5, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.5 ms]
+   [Other: 37.1 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 34.8 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.4 ms]
+   [Eden: 8288.0M(27520.0M)->0.0B(1760.0M) Survivors: 160.0M->544.0M Heap: 15432.2M(46144.0M)->7537.6M(46144.0M)]
+Heap after GC invocations=5478 (full 798):
+ garbage-first heap   total 47251456K, used 7718524K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 17 young (557056K), 17 survivors (557056K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.86 sys=0.01, real=0.39 secs] 
+{Heap before GC invocations=5478 (full 798):
+ garbage-first heap   total 47251456K, used 7718524K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 17 young (557056K), 17 survivors (557056K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:28:19.913+0800: 114390.902: [GC concurrent-root-region-scan-start]
+2021-08-25T11:28:19.913+0800: 114390.902: [Full GC (Metadata GC Threshold) 2021-08-25T11:28:20.006+0800: 114390.995: [GC concurrent-root-region-scan-end, 0.0935062 secs]
+2021-08-25T11:28:20.006+0800: 114390.995: [GC concurrent-mark-start]
+ 7537M->6995M(46144M), 4.0753277 secs]
+   [Eden: 0.0B(1760.0M)->0.0B(2304.0M) Survivors: 544.0M->0.0B Heap: 7537.6M(46144.0M)->6995.3M(46144.0M)], [Metaspace: 1792694K->291614K(698368K)]
+Heap after GC invocations=5479 (full 799):
+ garbage-first heap   total 47251456K, used 7163163K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291614K, capacity 309627K, committed 698176K, reserved 698368K
+}
+ [Times: user=4.58 sys=0.16, real=4.08 secs] 
+2021-08-25T11:28:23.989+0800: 114394.978: Total time for which application threads were stopped: 4.4736239 seconds, Stopping threads took: 0.0004745 seconds
+2021-08-25T11:28:23.995+0800: 114394.984: Total time for which application threads were stopped: 0.0059311 seconds, Stopping threads took: 0.0002792 seconds
+2021-08-25T11:28:23.995+0800: 114394.984: [GC concurrent-mark-abort]
+2021-08-25T11:28:24.000+0800: 114394.989: Total time for which application threads were stopped: 0.0054973 seconds, Stopping threads took: 0.0001612 seconds
+2021-08-25T11:28:24.005+0800: 114394.994: Total time for which application threads were stopped: 0.0052419 seconds, Stopping threads took: 0.0002530 seconds
+2021-08-25T11:28:24.011+0800: 114395.000: Total time for which application threads were stopped: 0.0052184 seconds, Stopping threads took: 0.0002330 seconds
+2021-08-25T11:28:24.040+0800: 114395.029: Total time for which application threads were stopped: 0.0277108 seconds, Stopping threads took: 0.0216694 seconds
+2021-08-25T11:28:24.046+0800: 114395.035: Total time for which application threads were stopped: 0.0060251 seconds, Stopping threads took: 0.0003603 seconds
+2021-08-25T11:28:24.052+0800: 114395.041: Total time for which application threads were stopped: 0.0054971 seconds, Stopping threads took: 0.0001259 seconds
+2021-08-25T11:28:24.057+0800: 114395.046: Total time for which application threads were stopped: 0.0053119 seconds, Stopping threads took: 0.0001175 seconds
+2021-08-25T11:28:24.062+0800: 114395.051: Total time for which application threads were stopped: 0.0051783 seconds, Stopping threads took: 0.0001271 seconds
+2021-08-25T11:28:24.067+0800: 114395.056: Total time for which application threads were stopped: 0.0052712 seconds, Stopping threads took: 0.0003249 seconds
+2021-08-25T11:28:24.072+0800: 114395.061: Total time for which application threads were stopped: 0.0049574 seconds, Stopping threads took: 0.0001339 seconds
+2021-08-25T11:28:24.077+0800: 114395.066: Total time for which application threads were stopped: 0.0049276 seconds, Stopping threads took: 0.0001447 seconds
+2021-08-25T11:28:24.082+0800: 114395.071: Total time for which application threads were stopped: 0.0048735 seconds, Stopping threads took: 0.0001612 seconds
+2021-08-25T11:28:24.087+0800: 114395.076: Total time for which application threads were stopped: 0.0048300 seconds, Stopping threads took: 0.0001389 seconds
+2021-08-25T11:28:24.092+0800: 114395.081: Total time for which application threads were stopped: 0.0048527 seconds, Stopping threads took: 0.0001745 seconds
+2021-08-25T11:28:24.097+0800: 114395.086: Total time for which application threads were stopped: 0.0047488 seconds, Stopping threads took: 0.0001369 seconds
+2021-08-25T11:28:24.101+0800: 114395.091: Total time for which application threads were stopped: 0.0046934 seconds, Stopping threads took: 0.0001452 seconds
+2021-08-25T11:28:24.106+0800: 114395.095: Total time for which application threads were stopped: 0.0046293 seconds, Stopping threads took: 0.0001347 seconds
+2021-08-25T11:28:24.111+0800: 114395.100: Total time for which application threads were stopped: 0.0048726 seconds, Stopping threads took: 0.0003287 seconds
+2021-08-25T11:28:24.139+0800: 114395.128: Total time for which application threads were stopped: 0.0270871 seconds, Stopping threads took: 0.0212419 seconds
+2021-08-25T11:28:24.145+0800: 114395.134: Total time for which application threads were stopped: 0.0057665 seconds, Stopping threads took: 0.0003012 seconds
+2021-08-25T11:28:24.169+0800: 114395.158: Total time for which application threads were stopped: 0.0241192 seconds, Stopping threads took: 0.0181357 seconds
+2021-08-25T11:28:24.175+0800: 114395.164: Total time for which application threads were stopped: 0.0057234 seconds, Stopping threads took: 0.0001654 seconds
+2021-08-25T11:28:24.180+0800: 114395.169: Total time for which application threads were stopped: 0.0055579 seconds, Stopping threads took: 0.0002368 seconds
+2021-08-25T11:28:24.186+0800: 114395.175: Total time for which application threads were stopped: 0.0057919 seconds, Stopping threads took: 0.0001404 seconds
+2021-08-25T11:28:24.192+0800: 114395.181: Total time for which application threads were stopped: 0.0052568 seconds, Stopping threads took: 0.0001945 seconds
+2021-08-25T11:28:25.198+0800: 114396.187: Total time for which application threads were stopped: 0.0061619 seconds, Stopping threads took: 0.0005189 seconds
+{Heap before GC invocations=5479 (full 799):
+ garbage-first heap   total 47251456K, used 9522459K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 579512K, capacity 652425K, committed 698176K, reserved 698368K
+2021-08-25T11:28:25.646+0800: 114396.635: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  254250464 bytes,  254250464 total
+- age   2:   61934392 bytes,  316184856 total
+- age   3:   50801560 bytes,  366986416 total
+, 0.2126594 secs]
+   [Parallel Time: 183.3 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114396636.2, Avg: 114396636.3, Max: 114396636.3, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.3, Avg: 13.0, Max: 183.2, Diff: 181.9, Sum: 208.6]
+      [Update RS (ms): Min: 0.0, Avg: 0.6, Max: 1.0, Diff: 1.0, Sum: 9.3]
+         [Processed Buffers: Min: 0, Avg: 19.8, Max: 43, Diff: 43, Sum: 316]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 1.1, Max: 1.8, Diff: 1.8, Sum: 18.0]
+      [Termination (ms): Min: 0.0, Avg: 168.4, Max: 179.7, Diff: 179.7, Sum: 2694.2]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 183.1, Avg: 183.2, Max: 183.2, Diff: 0.1, Sum: 2930.5]
+      [GC Worker End (ms): Min: 114396819.4, Avg: 114396819.4, Max: 114396819.5, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 29.1 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 27.0 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 9299.3M(46144.0M)->7283.3M(46144.0M)]
+Heap after GC invocations=5480 (full 799):
+ garbage-first heap   total 47251456K, used 7458093K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 579512K, capacity 652425K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.88 sys=0.01, real=0.21 secs] 
+2021-08-25T11:28:25.860+0800: 114396.849: Total time for which application threads were stopped: 0.2192552 seconds, Stopping threads took: 0.0005176 seconds
+{Heap before GC invocations=5480 (full 799):
+ garbage-first heap   total 47251456K, used 9522477K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 809845K, capacity 926681K, committed 926720K, reserved 927744K
+2021-08-25T11:28:27.022+0800: 114398.011: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:   70976208 bytes,   70976208 total
+, 0.2850355 secs]
+   [Parallel Time: 262.1 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114398011.2, Avg: 114398011.3, Max: 114398011.3, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 18.2, Max: 261.9, Diff: 260.8, Sum: 291.1]
+      [Update RS (ms): Min: 0.0, Avg: 0.8, Max: 2.3, Diff: 2.3, Sum: 12.7]
+         [Processed Buffers: Min: 0, Avg: 16.8, Max: 47, Diff: 47, Sum: 269]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.3]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 2.0, Max: 3.0, Diff: 3.0, Sum: 32.1]
+      [Termination (ms): Min: 0.0, Avg: 240.9, Max: 257.0, Diff: 257.0, Sum: 3854.2]
+         [Termination Attempts: Min: 1, Avg: 7.8, Max: 12, Diff: 11, Sum: 124]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 261.8, Avg: 261.9, Max: 262.0, Diff: 0.1, Sum: 4190.5]
+      [GC Worker End (ms): Min: 114398273.2, Avg: 114398273.2, Max: 114398273.2, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 22.7 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.0 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27456.0M) Survivors: 288.0M->224.0M Heap: 9299.3M(46144.0M)->7215.3M(46144.0M)]
+Heap after GC invocations=5481 (full 799):
+ garbage-first heap   total 47251456K, used 7388480K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 7 young (229376K), 7 survivors (229376K)
+ Metaspace       used 809845K, capacity 926681K, committed 926720K, reserved 927744K
+}
+ [Times: user=4.06 sys=0.01, real=0.29 secs] 
+2021-08-25T11:28:27.307+0800: 114398.296: Total time for which application threads were stopped: 0.2917397 seconds, Stopping threads took: 0.0005070 seconds
+2021-08-25T11:28:28.313+0800: 114399.302: Total time for which application threads were stopped: 0.0061090 seconds, Stopping threads took: 0.0004975 seconds
+2021-08-25T11:28:29.320+0800: 114400.309: Total time for which application threads were stopped: 0.0061405 seconds, Stopping threads took: 0.0004984 seconds
+2021-08-25T11:28:30.326+0800: 114401.315: Total time for which application threads were stopped: 0.0061956 seconds, Stopping threads took: 0.0005201 seconds
+{Heap before GC invocations=5481 (full 799):
+ garbage-first heap   total 47251456K, used 15744320K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 263 young (8617984K), 7 survivors (229376K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:28:31.969+0800: 114402.958: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:   66113648 bytes,   66113648 total
+- age   2:   64150600 bytes,  130264248 total
+, 0.3875850 secs]
+   [Parallel Time: 349.4 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114403051.6, Avg: 114403051.6, Max: 114403051.7, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 248.8, Avg: 249.2, Max: 249.4, Diff: 0.6, Sum: 3986.8]
+      [Update RS (ms): Min: 0.7, Avg: 1.6, Max: 2.4, Diff: 1.8, Sum: 25.2]
+         [Processed Buffers: Min: 1, Avg: 23.6, Max: 59, Diff: 58, Sum: 377]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 0.9]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 4.6, Avg: 5.4, Max: 6.4, Diff: 1.8, Sum: 87.2]
+      [Termination (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 1.4]
+         [Termination Attempts: Min: 1, Avg: 1.3, Max: 3, Diff: 2, Sum: 21]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 1.1]
+      [GC Worker Total (ms): Min: 256.3, Avg: 256.4, Max: 256.5, Diff: 0.2, Sum: 4102.7]
+      [GC Worker End (ms): Min: 114403308.0, Avg: 114403308.0, Max: 114403308.1, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.5 ms]
+   [Other: 37.6 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 35.4 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.4 ms]
+   [Eden: 8192.0M(27456.0M)->0.0B(1760.0M) Survivors: 224.0M->544.0M Heap: 15376.1M(46144.0M)->7521.7M(46144.0M)]
+Heap after GC invocations=5482 (full 799):
+ garbage-first heap   total 47251456K, used 7702264K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 17 young (557056K), 17 survivors (557056K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.82 sys=0.00, real=0.39 secs] 
+{Heap before GC invocations=5482 (full 799):
+ garbage-first heap   total 47251456K, used 7702264K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 17 young (557056K), 17 survivors (557056K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:28:32.357+0800: 114403.346: [GC concurrent-root-region-scan-start]
+2021-08-25T11:28:32.357+0800: 114403.346: [Full GC (Metadata GC Threshold) 2021-08-25T11:28:32.449+0800: 114403.438: [GC concurrent-root-region-scan-end, 0.0921984 secs]
+2021-08-25T11:28:32.449+0800: 114403.438: [GC concurrent-mark-start]
+ 7521M->7002M(46144M), 3.9742692 secs]
+   [Eden: 0.0B(1760.0M)->0.0B(2304.0M) Survivors: 544.0M->0.0B Heap: 7521.7M(46144.0M)->7002.8M(46144.0M)], [Metaspace: 1792694K->291615K(698368K)]
+Heap after GC invocations=5483 (full 800):
+ garbage-first heap   total 47251456K, used 7170892K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291615K, capacity 309628K, committed 698176K, reserved 698368K
+}
+ [Times: user=4.44 sys=0.15, real=3.97 secs] 
+2021-08-25T11:28:36.332+0800: 114407.321: Total time for which application threads were stopped: 4.3687352 seconds, Stopping threads took: 0.0004624 seconds
+2021-08-25T11:28:36.354+0800: 114407.343: Total time for which application threads were stopped: 0.0222751 seconds, Stopping threads took: 0.0166571 seconds
+2021-08-25T11:28:36.354+0800: 114407.343: [GC concurrent-mark-abort]
+2021-08-25T11:28:36.360+0800: 114407.349: Total time for which application threads were stopped: 0.0055238 seconds, Stopping threads took: 0.0002054 seconds
+2021-08-25T11:28:36.365+0800: 114407.354: Total time for which application threads were stopped: 0.0052564 seconds, Stopping threads took: 0.0001326 seconds
+2021-08-25T11:28:36.370+0800: 114407.359: Total time for which application threads were stopped: 0.0050881 seconds, Stopping threads took: 0.0001184 seconds
+2021-08-25T11:28:36.375+0800: 114407.364: Total time for which application threads were stopped: 0.0049276 seconds, Stopping threads took: 0.0001087 seconds
+2021-08-25T11:28:36.380+0800: 114407.369: Total time for which application threads were stopped: 0.0049120 seconds, Stopping threads took: 0.0001405 seconds
+2021-08-25T11:28:36.385+0800: 114407.374: Total time for which application threads were stopped: 0.0048354 seconds, Stopping threads took: 0.0001510 seconds
+2021-08-25T11:28:36.401+0800: 114407.391: Total time for which application threads were stopped: 0.0151987 seconds, Stopping threads took: 0.0094799 seconds
+2021-08-25T11:28:36.407+0800: 114407.396: Total time for which application threads were stopped: 0.0056107 seconds, Stopping threads took: 0.0001648 seconds
+2021-08-25T11:28:36.413+0800: 114407.402: Total time for which application threads were stopped: 0.0054595 seconds, Stopping threads took: 0.0002071 seconds
+2021-08-25T11:28:36.418+0800: 114407.407: Total time for which application threads were stopped: 0.0052813 seconds, Stopping threads took: 0.0001160 seconds
+2021-08-25T11:28:36.423+0800: 114407.412: Total time for which application threads were stopped: 0.0051560 seconds, Stopping threads took: 0.0001172 seconds
+2021-08-25T11:28:36.428+0800: 114407.417: Total time for which application threads were stopped: 0.0050921 seconds, Stopping threads took: 0.0001495 seconds
+2021-08-25T11:28:36.433+0800: 114407.422: Total time for which application threads were stopped: 0.0050462 seconds, Stopping threads took: 0.0001511 seconds
+2021-08-25T11:28:36.438+0800: 114407.428: Total time for which application threads were stopped: 0.0050947 seconds, Stopping threads took: 0.0001679 seconds
+2021-08-25T11:28:36.444+0800: 114407.433: Total time for which application threads were stopped: 0.0050526 seconds, Stopping threads took: 0.0001437 seconds
+2021-08-25T11:28:36.449+0800: 114407.438: Total time for which application threads were stopped: 0.0050877 seconds, Stopping threads took: 0.0001838 seconds
+2021-08-25T11:28:36.454+0800: 114407.443: Total time for which application threads were stopped: 0.0050896 seconds, Stopping threads took: 0.0002167 seconds
+2021-08-25T11:28:36.460+0800: 114407.449: Total time for which application threads were stopped: 0.0062526 seconds, Stopping threads took: 0.0001610 seconds
+2021-08-25T11:28:36.465+0800: 114407.454: Total time for which application threads were stopped: 0.0050178 seconds, Stopping threads took: 0.0001657 seconds
+2021-08-25T11:28:36.470+0800: 114407.459: Total time for which application threads were stopped: 0.0049267 seconds, Stopping threads took: 0.0001591 seconds
+2021-08-25T11:28:36.475+0800: 114407.464: Total time for which application threads were stopped: 0.0048840 seconds, Stopping threads took: 0.0001615 seconds
+2021-08-25T11:28:36.480+0800: 114407.469: Total time for which application threads were stopped: 0.0047834 seconds, Stopping threads took: 0.0001281 seconds
+2021-08-25T11:28:36.485+0800: 114407.474: Total time for which application threads were stopped: 0.0047996 seconds, Stopping threads took: 0.0001533 seconds
+2021-08-25T11:28:36.489+0800: 114407.479: Total time for which application threads were stopped: 0.0047379 seconds, Stopping threads took: 0.0001417 seconds
+2021-08-25T11:28:36.494+0800: 114407.483: Total time for which application threads were stopped: 0.0047459 seconds, Stopping threads took: 0.0001883 seconds
+2021-08-25T11:28:37.501+0800: 114408.490: Total time for which application threads were stopped: 0.0061900 seconds, Stopping threads took: 0.0004545 seconds
+{Heap before GC invocations=5483 (full 800):
+ garbage-first heap   total 47251456K, used 9530188K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 578827K, capacity 651609K, committed 698176K, reserved 698368K
+2021-08-25T11:28:37.900+0800: 114408.889: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  239965960 bytes,  239965960 total
+- age   2:   56286008 bytes,  296251968 total
+- age   3:   59473648 bytes,  355725616 total
+, 0.2248759 secs]
+   [Parallel Time: 200.7 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114408890.1, Avg: 114408890.2, Max: 114408890.2, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 7.0, Avg: 20.6, Max: 200.3, Diff: 193.3, Sum: 329.2]
+      [Update RS (ms): Min: 0.0, Avg: 1.0, Max: 1.9, Diff: 1.9, Sum: 15.3]
+         [Processed Buffers: Min: 0, Avg: 22.9, Max: 99, Diff: 99, Sum: 367]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.1]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 1.0, Max: 2.0, Diff: 2.0, Sum: 16.5]
+      [Termination (ms): Min: 0.0, Avg: 177.7, Max: 189.8, Diff: 189.8, Sum: 2843.3]
+         [Termination Attempts: Min: 1, Avg: 1.2, Max: 2, Diff: 1, Sum: 20]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.3]
+      [GC Worker Total (ms): Min: 200.2, Avg: 200.3, Max: 200.6, Diff: 0.4, Sum: 3204.8]
+      [GC Worker End (ms): Min: 114409090.4, Avg: 114409090.5, Max: 114409090.7, Diff: 0.3]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 24.0 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 22.0 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 9306.8M(46144.0M)->7290.8M(46144.0M)]
+Heap after GC invocations=5484 (full 800):
+ garbage-first heap   total 47251456K, used 7465821K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 578827K, capacity 651609K, committed 698176K, reserved 698368K
+}
+ [Times: user=3.02 sys=0.02, real=0.23 secs] 
+2021-08-25T11:28:38.126+0800: 114409.115: Total time for which application threads were stopped: 0.2315825 seconds, Stopping threads took: 0.0005307 seconds
+2021-08-25T11:28:39.132+0800: 114410.121: Total time for which application threads were stopped: 0.0061898 seconds, Stopping threads took: 0.0005076 seconds
+{Heap before GC invocations=5484 (full 800):
+ garbage-first heap   total 47251456K, used 9530205K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 831556K, capacity 952533K, committed 952576K, reserved 954368K
+2021-08-25T11:28:39.339+0800: 114410.328: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:   75393008 bytes,   75393008 total
+, 0.3094109 secs]
+   [Parallel Time: 285.8 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114410328.6, Avg: 114410328.7, Max: 114410328.7, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.1, Avg: 19.3, Max: 285.7, Diff: 284.6, Sum: 309.0]
+      [Update RS (ms): Min: 0.0, Avg: 0.8, Max: 1.7, Diff: 1.7, Sum: 12.3]
+         [Processed Buffers: Min: 0, Avg: 17.1, Max: 54, Diff: 54, Sum: 274]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.3]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 1.8, Max: 2.7, Diff: 2.7, Sum: 29.0]
+      [Termination (ms): Min: 0.0, Avg: 263.7, Max: 281.4, Diff: 281.4, Sum: 4219.7]
+         [Termination Attempts: Min: 1, Avg: 1.5, Max: 3, Diff: 2, Sum: 24]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 285.6, Avg: 285.7, Max: 285.7, Diff: 0.1, Sum: 4570.5]
+      [GC Worker End (ms): Min: 114410614.3, Avg: 114410614.3, Max: 114410614.3, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 23.4 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.7 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(24416.0M) Survivors: 288.0M->256.0M Heap: 9306.8M(46144.0M)->7237.9M(46144.0M)]
+Heap after GC invocations=5485 (full 800):
+ garbage-first heap   total 47251456K, used 7411652K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 8 young (262144K), 8 survivors (262144K)
+ Metaspace       used 831556K, capacity 952533K, committed 952576K, reserved 954368K
+}
+ [Times: user=4.46 sys=0.03, real=0.31 secs] 
+2021-08-25T11:28:39.649+0800: 114410.638: Total time for which application threads were stopped: 0.3166590 seconds, Stopping threads took: 0.0005277 seconds
+2021-08-25T11:28:40.655+0800: 114411.644: Total time for which application threads were stopped: 0.0061452 seconds, Stopping threads took: 0.0005086 seconds
+2021-08-25T11:28:42.661+0800: 114413.651: Total time for which application threads were stopped: 0.0061671 seconds, Stopping threads took: 0.0005005 seconds
+{Heap before GC invocations=5485 (full 800):
+ garbage-first heap   total 47251456K, used 15800260K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 265 young (8683520K), 8 survivors (262144K)
+ Metaspace       used 1792693K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:28:44.335+0800: 114415.324: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1627389952 bytes, new threshold 15 (max 15)
+- age   1:   66905864 bytes,   66905864 total
+- age   2:   62804704 bytes,  129710568 total
+, 0.3827123 secs]
+   [Parallel Time: 345.7 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114415415.9, Avg: 114415415.9, Max: 114415416.0, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 247.0, Avg: 247.4, Max: 247.6, Diff: 0.7, Sum: 3958.7]
+      [Update RS (ms): Min: 0.4, Avg: 1.6, Max: 2.5, Diff: 2.0, Sum: 26.1]
+         [Processed Buffers: Min: 1, Avg: 27.9, Max: 94, Diff: 93, Sum: 446]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 0.8]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 4.4, Avg: 5.2, Max: 6.3, Diff: 1.9, Sum: 82.5]
+      [Termination (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 1.1]
+         [Termination Attempts: Min: 1, Avg: 1.3, Max: 3, Diff: 2, Sum: 21]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 0.8]
+      [GC Worker Total (ms): Min: 254.3, Avg: 254.4, Max: 254.4, Diff: 0.2, Sum: 4070.1]
+      [GC Worker End (ms): Min: 114415670.3, Avg: 114415670.3, Max: 114415670.4, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.5 ms]
+   [Other: 36.6 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 34.3 ms]
+      [Ref Enq: 0.1 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.4 ms]
+   [Eden: 8224.0M(24384.0M)->0.0B(1792.0M) Survivors: 256.0M->512.0M Heap: 15434.2M(46144.0M)->7504.4M(46144.0M)]
+Heap after GC invocations=5486 (full 800):
+ garbage-first heap   total 47251456K, used 7684505K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 16 young (524288K), 16 survivors (524288K)
+ Metaspace       used 1792693K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.85 sys=0.00, real=0.39 secs] 
+{Heap before GC invocations=5486 (full 800):
+ garbage-first heap   total 47251456K, used 7684505K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 16 young (524288K), 16 survivors (524288K)
+ Metaspace       used 1792693K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:28:44.718+0800: 114415.707: [GC concurrent-root-region-scan-start]
+2021-08-25T11:28:44.718+0800: 114415.707: [Full GC (Metadata GC Threshold) 2021-08-25T11:28:44.810+0800: 114415.799: [GC concurrent-root-region-scan-end, 0.0917785 secs]
+2021-08-25T11:28:44.810+0800: 114415.799: [GC concurrent-mark-start]
+ 7504M->6974M(46144M), 3.9775345 secs]
+   [Eden: 0.0B(1792.0M)->0.0B(2304.0M) Survivors: 512.0M->0.0B Heap: 7504.4M(46144.0M)->6974.7M(46144.0M)], [Metaspace: 1792693K->291617K(698368K)]
+Heap after GC invocations=5487 (full 801):
+ garbage-first heap   total 47251456K, used 7142084K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291617K, capacity 309631K, committed 698176K, reserved 698368K
+}
+ [Times: user=4.43 sys=0.15, real=3.98 secs] 
+2021-08-25T11:28:48.696+0800: 114419.685: Total time for which application threads were stopped: 4.3670621 seconds, Stopping threads took: 0.0004526 seconds
+2021-08-25T11:28:48.702+0800: 114419.691: Total time for which application threads were stopped: 0.0058474 seconds, Stopping threads took: 0.0002404 seconds
+2021-08-25T11:28:48.702+0800: 114419.691: [GC concurrent-mark-abort]
+2021-08-25T11:28:48.708+0800: 114419.697: Total time for which application threads were stopped: 0.0055430 seconds, Stopping threads took: 0.0001904 seconds
+2021-08-25T11:28:48.713+0800: 114419.702: Total time for which application threads were stopped: 0.0053995 seconds, Stopping threads took: 0.0001968 seconds
+2021-08-25T11:28:48.718+0800: 114419.707: Total time for which application threads were stopped: 0.0051650 seconds, Stopping threads took: 0.0001348 seconds
+2021-08-25T11:28:48.723+0800: 114419.712: Total time for which application threads were stopped: 0.0050484 seconds, Stopping threads took: 0.0001579 seconds
+2021-08-25T11:28:48.730+0800: 114419.719: Total time for which application threads were stopped: 0.0056505 seconds, Stopping threads took: 0.0006118 seconds
+2021-08-25T11:28:48.735+0800: 114419.724: Total time for which application threads were stopped: 0.0052619 seconds, Stopping threads took: 0.0002705 seconds
+2021-08-25T11:28:48.740+0800: 114419.729: Total time for which application threads were stopped: 0.0050244 seconds, Stopping threads took: 0.0001522 seconds
+2021-08-25T11:28:48.745+0800: 114419.734: Total time for which application threads were stopped: 0.0049097 seconds, Stopping threads took: 0.0001307 seconds
+2021-08-25T11:28:48.750+0800: 114419.739: Total time for which application threads were stopped: 0.0048125 seconds, Stopping threads took: 0.0001216 seconds
+2021-08-25T11:28:48.755+0800: 114419.744: Total time for which application threads were stopped: 0.0047816 seconds, Stopping threads took: 0.0002491 seconds
+2021-08-25T11:28:48.777+0800: 114419.766: Total time for which application threads were stopped: 0.0226551 seconds, Stopping threads took: 0.0168711 seconds
+2021-08-25T11:28:48.783+0800: 114419.772: Total time for which application threads were stopped: 0.0055966 seconds, Stopping threads took: 0.0001418 seconds
+2021-08-25T11:28:48.789+0800: 114419.778: Total time for which application threads were stopped: 0.0054522 seconds, Stopping threads took: 0.0002723 seconds
+2021-08-25T11:28:48.794+0800: 114419.783: Total time for which application threads were stopped: 0.0051881 seconds, Stopping threads took: 0.0002356 seconds
+2021-08-25T11:28:48.799+0800: 114419.788: Total time for which application threads were stopped: 0.0049810 seconds, Stopping threads took: 0.0001411 seconds
+2021-08-25T11:28:48.804+0800: 114419.793: Total time for which application threads were stopped: 0.0048476 seconds, Stopping threads took: 0.0001325 seconds
+2021-08-25T11:28:48.809+0800: 114419.798: Total time for which application threads were stopped: 0.0049167 seconds, Stopping threads took: 0.0001752 seconds
+2021-08-25T11:28:48.813+0800: 114419.803: Total time for which application threads were stopped: 0.0048541 seconds, Stopping threads took: 0.0001306 seconds
+2021-08-25T11:28:48.818+0800: 114419.807: Total time for which application threads were stopped: 0.0047841 seconds, Stopping threads took: 0.0001290 seconds
+2021-08-25T11:28:48.823+0800: 114419.812: Total time for which application threads were stopped: 0.0049389 seconds, Stopping threads took: 0.0002716 seconds
+2021-08-25T11:28:48.848+0800: 114419.837: Total time for which application threads were stopped: 0.0238736 seconds, Stopping threads took: 0.0179640 seconds
+2021-08-25T11:28:48.853+0800: 114419.842: Total time for which application threads were stopped: 0.0058234 seconds, Stopping threads took: 0.0002290 seconds
+2021-08-25T11:28:49.860+0800: 114420.849: Total time for which application threads were stopped: 0.0061395 seconds, Stopping threads took: 0.0004977 seconds
+{Heap before GC invocations=5487 (full 801):
+ garbage-first heap   total 47251456K, used 9501380K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 579133K, capacity 651973K, committed 698176K, reserved 698368K
+2021-08-25T11:28:50.348+0800: 114421.337: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  242839336 bytes,  242839336 total
+- age   2:   54729144 bytes,  297568480 total
+- age   3:   58429872 bytes,  355998352 total
+, 0.2053927 secs]
+   [Parallel Time: 180.8 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114421337.8, Avg: 114421337.9, Max: 114421338.0, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.1, Avg: 12.8, Max: 180.6, Diff: 179.4, Sum: 204.1]
+      [Update RS (ms): Min: 0.0, Avg: 0.7, Max: 1.4, Diff: 1.4, Sum: 11.4]
+         [Processed Buffers: Min: 0, Avg: 19.2, Max: 54, Diff: 54, Sum: 308]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 1.2, Max: 2.0, Diff: 2.0, Sum: 18.5]
+      [Termination (ms): Min: 0.0, Avg: 165.9, Max: 177.1, Diff: 177.1, Sum: 2654.7]
+         [Termination Attempts: Min: 1, Avg: 1.8, Max: 3, Diff: 2, Sum: 29]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 180.5, Avg: 180.6, Max: 180.6, Diff: 0.1, Sum: 2889.2]
+      [GC Worker End (ms): Min: 114421518.5, Avg: 114421518.5, Max: 114421518.5, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 24.4 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 22.5 ms]
+      [Ref Enq: 0.1 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 9278.7M(46144.0M)->7262.7M(46144.0M)]
+Heap after GC invocations=5488 (full 801):
+ garbage-first heap   total 47251456K, used 7437014K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 579133K, capacity 651973K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.83 sys=0.02, real=0.20 secs] 
+2021-08-25T11:28:50.554+0800: 114421.543: Total time for which application threads were stopped: 0.2119306 seconds, Stopping threads took: 0.0004963 seconds
+2021-08-25T11:28:51.560+0800: 114422.549: Total time for which application threads were stopped: 0.0062725 seconds, Stopping threads took: 0.0005890 seconds
+{Heap before GC invocations=5488 (full 801):
+ garbage-first heap   total 47251456K, used 9501398K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 819545K, capacity 938231K, committed 938240K, reserved 940032K
+2021-08-25T11:28:51.703+0800: 114422.692: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:   75191160 bytes,   75191160 total
+, 0.3022571 secs]
+   [Parallel Time: 279.2 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114422692.7, Avg: 114422692.8, Max: 114422692.9, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 19.1, Max: 279.0, Diff: 277.8, Sum: 304.8]
+      [Update RS (ms): Min: 0.0, Avg: 1.0, Max: 2.1, Diff: 2.1, Sum: 16.5]
+         [Processed Buffers: Min: 0, Avg: 18.1, Max: 69, Diff: 69, Sum: 289]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.3]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 2.8, Max: 4.1, Diff: 4.1, Sum: 45.5]
+      [Termination (ms): Min: 0.0, Avg: 256.0, Max: 273.1, Diff: 273.1, Sum: 4096.6]
+         [Termination Attempts: Min: 1, Avg: 1.6, Max: 3, Diff: 2, Sum: 25]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 278.9, Avg: 279.0, Max: 279.0, Diff: 0.1, Sum: 4463.9]
+      [GC Worker End (ms): Min: 114422971.8, Avg: 114422971.8, Max: 114422971.8, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 22.8 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.1 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27392.0M) Survivors: 288.0M->288.0M Heap: 9278.7M(46144.0M)->7241.8M(46144.0M)]
+Heap after GC invocations=5489 (full 801):
+ garbage-first heap   total 47251456K, used 7415609K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 819545K, capacity 938231K, committed 938240K, reserved 940032K
+}
+ [Times: user=4.36 sys=0.02, real=0.31 secs] 
+2021-08-25T11:28:52.006+0800: 114422.995: Total time for which application threads were stopped: 0.3088876 seconds, Stopping threads took: 0.0005068 seconds
+2021-08-25T11:28:56.012+0800: 114427.001: Total time for which application threads were stopped: 0.0060673 seconds, Stopping threads took: 0.0004927 seconds
+{Heap before GC invocations=5489 (full 801):
+ garbage-first heap   total 47251456K, used 15771449K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 265 young (8683520K), 9 survivors (294912K)
+ Metaspace       used 1792695K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:28:56.570+0800: 114427.559: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:   97714592 bytes,   97714592 total
+- age   2:   59997272 bytes,  157711864 total
+, 0.3849294 secs]
+   [Parallel Time: 347.5 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114427651.1, Avg: 114427651.2, Max: 114427651.2, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 248.0, Avg: 248.1, Max: 248.3, Diff: 0.3, Sum: 3969.8]
+      [Update RS (ms): Min: 0.5, Avg: 1.7, Max: 3.0, Diff: 2.5, Sum: 27.6]
+         [Processed Buffers: Min: 1, Avg: 25.1, Max: 85, Diff: 84, Sum: 401]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 0.9]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 4.6, Avg: 5.9, Max: 7.2, Diff: 2.6, Sum: 94.3]
+      [Termination (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 1.1]
+      [GC Worker Total (ms): Min: 255.8, Avg: 255.9, Max: 256.0, Diff: 0.2, Sum: 4093.7]
+      [GC Worker End (ms): Min: 114427907.0, Avg: 114427907.0, Max: 114427907.1, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.5 ms]
+   [Other: 36.9 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 34.7 ms]
+      [Ref Enq: 0.1 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.4 ms]
+   [Eden: 8192.0M(27392.0M)->0.0B(1632.0M) Survivors: 288.0M->672.0M Heap: 15424.8M(46144.0M)->7631.6M(46144.0M)]
+Heap after GC invocations=5490 (full 801):
+ garbage-first heap   total 47251456K, used 7814742K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 21 young (688128K), 21 survivors (688128K)
+ Metaspace       used 1792695K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.87 sys=0.00, real=0.38 secs] 
+{Heap before GC invocations=5490 (full 801):
+ garbage-first heap   total 47251456K, used 7814742K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 21 young (688128K), 21 survivors (688128K)
+ Metaspace       used 1792695K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:28:56.955+0800: 114427.944: [GC concurrent-root-region-scan-start]
+2021-08-25T11:28:56.955+0800: 114427.944: [Full GC (Metadata GC Threshold) 2021-08-25T11:28:57.048+0800: 114428.037: [GC concurrent-root-region-scan-end, 0.0927132 secs]
+2021-08-25T11:28:57.048+0800: 114428.037: [GC concurrent-mark-start]
+ 7631M->6989M(46144M), 3.9441796 secs]
+   [Eden: 0.0B(1632.0M)->0.0B(2304.0M) Survivors: 672.0M->0.0B Heap: 7631.6M(46144.0M)->6989.8M(46144.0M)], [Metaspace: 1792695K->291613K(698368K)]
+Heap after GC invocations=5491 (full 802):
+ garbage-first heap   total 47251456K, used 7157532K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291613K, capacity 309626K, committed 698176K, reserved 698368K
+}
+ [Times: user=4.42 sys=0.16, real=3.95 secs] 
+2021-08-25T11:29:00.900+0800: 114431.889: Total time for which application threads were stopped: 4.3359308 seconds, Stopping threads took: 0.0004487 seconds
+2021-08-25T11:29:00.906+0800: 114431.895: Total time for which application threads were stopped: 0.0057654 seconds, Stopping threads took: 0.0001933 seconds
+2021-08-25T11:29:00.906+0800: 114431.895: [GC concurrent-mark-abort]
+2021-08-25T11:29:00.911+0800: 114431.900: Total time for which application threads were stopped: 0.0054486 seconds, Stopping threads took: 0.0002754 seconds
+2021-08-25T11:29:00.917+0800: 114431.906: Total time for which application threads were stopped: 0.0053284 seconds, Stopping threads took: 0.0002520 seconds
+2021-08-25T11:29:00.922+0800: 114431.911: Total time for which application threads were stopped: 0.0050168 seconds, Stopping threads took: 0.0001662 seconds
+2021-08-25T11:29:00.927+0800: 114431.916: Total time for which application threads were stopped: 0.0049935 seconds, Stopping threads took: 0.0002590 seconds
+2021-08-25T11:29:00.932+0800: 114431.921: Total time for which application threads were stopped: 0.0048307 seconds, Stopping threads took: 0.0002127 seconds
+2021-08-25T11:29:00.956+0800: 114431.945: Total time for which application threads were stopped: 0.0232552 seconds, Stopping threads took: 0.0173673 seconds
+2021-08-25T11:29:00.962+0800: 114431.951: Total time for which application threads were stopped: 0.0065857 seconds, Stopping threads took: 0.0010687 seconds
+2021-08-25T11:29:00.968+0800: 114431.957: Total time for which application threads were stopped: 0.0054813 seconds, Stopping threads took: 0.0002063 seconds
+2021-08-25T11:29:00.973+0800: 114431.962: Total time for which application threads were stopped: 0.0052759 seconds, Stopping threads took: 0.0001851 seconds
+2021-08-25T11:29:00.978+0800: 114431.967: Total time for which application threads were stopped: 0.0051662 seconds, Stopping threads took: 0.0001781 seconds
+2021-08-25T11:29:00.983+0800: 114431.972: Total time for which application threads were stopped: 0.0051017 seconds, Stopping threads took: 0.0002549 seconds
+2021-08-25T11:29:00.988+0800: 114431.978: Total time for which application threads were stopped: 0.0050509 seconds, Stopping threads took: 0.0002194 seconds
+2021-08-25T11:29:00.993+0800: 114431.982: Total time for which application threads were stopped: 0.0048647 seconds, Stopping threads took: 0.0001476 seconds
+2021-08-25T11:29:00.998+0800: 114431.987: Total time for which application threads were stopped: 0.0048022 seconds, Stopping threads took: 0.0001439 seconds
+2021-08-25T11:29:01.003+0800: 114431.992: Total time for which application threads were stopped: 0.0048512 seconds, Stopping threads took: 0.0002430 seconds
+2021-08-25T11:29:01.008+0800: 114431.997: Total time for which application threads were stopped: 0.0047225 seconds, Stopping threads took: 0.0001517 seconds
+2021-08-25T11:29:01.013+0800: 114432.002: Total time for which application threads were stopped: 0.0046462 seconds, Stopping threads took: 0.0001239 seconds
+2021-08-25T11:29:01.017+0800: 114432.006: Total time for which application threads were stopped: 0.0048237 seconds, Stopping threads took: 0.0002331 seconds
+2021-08-25T11:29:01.022+0800: 114432.011: Total time for which application threads were stopped: 0.0048650 seconds, Stopping threads took: 0.0002543 seconds
+2021-08-25T11:29:01.049+0800: 114432.038: Total time for which application threads were stopped: 0.0268223 seconds, Stopping threads took: 0.0209226 seconds
+2021-08-25T11:29:01.055+0800: 114432.044: Total time for which application threads were stopped: 0.0057617 seconds, Stopping threads took: 0.0001936 seconds
+2021-08-25T11:29:01.061+0800: 114432.050: Total time for which application threads were stopped: 0.0054824 seconds, Stopping threads took: 0.0002142 seconds
+2021-08-25T11:29:02.067+0800: 114433.056: Total time for which application threads were stopped: 0.0062182 seconds, Stopping threads took: 0.0005029 seconds
+{Heap before GC invocations=5491 (full 802):
+ garbage-first heap   total 47251456K, used 9516828K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 552731K, capacity 620536K, committed 698176K, reserved 698368K
+2021-08-25T11:29:02.481+0800: 114433.470: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  238399072 bytes,  238399072 total
+- age   2:   80570712 bytes,  318969784 total
+- age   3:   59271400 bytes,  378241184 total
+, 0.1878145 secs]
+   [Parallel Time: 164.3 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114433470.6, Avg: 114433470.7, Max: 114433470.7, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.1, Avg: 11.7, Max: 164.1, Diff: 163.0, Sum: 187.8]
+      [Update RS (ms): Min: 0.0, Avg: 0.9, Max: 1.5, Diff: 1.5, Sum: 13.7]
+         [Processed Buffers: Min: 0, Avg: 23.5, Max: 54, Diff: 54, Sum: 376]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 1.6, Max: 2.7, Diff: 2.7, Sum: 26.2]
+      [Termination (ms): Min: 0.0, Avg: 149.9, Max: 159.9, Diff: 159.9, Sum: 2397.9]
+         [Termination Attempts: Min: 1, Avg: 1.4, Max: 2, Diff: 1, Sum: 23]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.3]
+      [GC Worker Total (ms): Min: 164.1, Avg: 164.1, Max: 164.2, Diff: 0.1, Sum: 2626.0]
+      [GC Worker End (ms): Min: 114433634.8, Avg: 114433634.8, Max: 114433634.8, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 23.3 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.4 ms]
+      [Ref Enq: 0.1 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 9293.8M(46144.0M)->7277.8M(46144.0M)]
+Heap after GC invocations=5492 (full 802):
+ garbage-first heap   total 47251456K, used 7452463K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 552731K, capacity 620536K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.58 sys=0.00, real=0.19 secs] 
+2021-08-25T11:29:02.669+0800: 114433.658: Total time for which application threads were stopped: 0.1943351 seconds, Stopping threads took: 0.0004853 seconds
+{Heap before GC invocations=5492 (full 802):
+ garbage-first heap   total 47251456K, used 9516847K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 796806K, capacity 911158K, committed 911360K, reserved 911360K
+2021-08-25T11:29:03.862+0800: 114434.851: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:   88433688 bytes,   88433688 total
+, 0.2890251 secs]
+   [Parallel Time: 265.2 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114434851.6, Avg: 114434851.6, Max: 114434851.7, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 18.2, Max: 264.3, Diff: 263.1, Sum: 291.6]
+      [Update RS (ms): Min: 0.0, Avg: 1.1, Max: 1.9, Diff: 1.9, Sum: 17.6]
+         [Processed Buffers: Min: 0, Avg: 23.4, Max: 72, Diff: 72, Sum: 375]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.4]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 2.7, Max: 4.1, Diff: 4.1, Sum: 42.5]
+      [Termination (ms): Min: 0.0, Avg: 242.4, Max: 259.3, Diff: 259.3, Sum: 3877.6]
+         [Termination Attempts: Min: 1, Avg: 4.8, Max: 7, Diff: 6, Sum: 76]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.3]
+      [GC Worker Total (ms): Min: 264.3, Avg: 264.4, Max: 265.1, Diff: 0.9, Sum: 4230.0]
+      [GC Worker End (ms): Min: 114435115.9, Avg: 114435116.0, Max: 114435116.8, Diff: 0.8]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 23.6 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.8 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27424.0M) Survivors: 288.0M->256.0M Heap: 9293.8M(46144.0M)->7225.9M(46144.0M)]
+Heap after GC invocations=5493 (full 802):
+ garbage-first heap   total 47251456K, used 7399363K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 8 young (262144K), 8 survivors (262144K)
+ Metaspace       used 796806K, capacity 911158K, committed 911360K, reserved 911360K
+}
+ [Times: user=4.16 sys=0.00, real=0.29 secs] 
+2021-08-25T11:29:04.151+0800: 114435.141: Total time for which application threads were stopped: 0.2956459 seconds, Stopping threads took: 0.0004800 seconds
+{Heap before GC invocations=5493 (full 802):
+ garbage-first heap   total 47251456K, used 15919043K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 269 young (8814592K), 8 survivors (262144K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:29:08.968+0800: 114439.957: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:   79623808 bytes,   79623808 total
+- age   2:   75967552 bytes,  155591360 total
+, 0.3916097 secs]
+   [Parallel Time: 353.2 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114440052.2, Avg: 114440052.3, Max: 114440052.4, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 249.4, Avg: 249.6, Max: 249.8, Diff: 0.4, Sum: 3994.2]
+      [Update RS (ms): Min: 0.6, Avg: 1.6, Max: 3.0, Diff: 2.3, Sum: 24.9]
+         [Processed Buffers: Min: 1, Avg: 24.2, Max: 83, Diff: 82, Sum: 388]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.2, Diff: 0.2, Sum: 1.1]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 4.6, Avg: 6.1, Max: 8.3, Diff: 3.7, Sum: 97.5]
+      [Termination (ms): Min: 0.0, Avg: 1.7, Max: 1.8, Diff: 1.8, Sum: 26.6]
+         [Termination Attempts: Min: 1, Avg: 1.8, Max: 4, Diff: 3, Sum: 29]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.5]
+      [GC Worker Total (ms): Min: 259.0, Avg: 259.0, Max: 259.1, Diff: 0.2, Sum: 4144.8]
+      [GC Worker End (ms): Min: 114440311.3, Avg: 114440311.3, Max: 114440311.4, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.5 ms]
+   [Other: 37.8 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 35.5 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.4 ms]
+   [Eden: 8352.0M(27424.0M)->0.0B(1664.0M) Survivors: 256.0M->640.0M Heap: 15562.1M(46144.0M)->7614.7M(46144.0M)]
+Heap after GC invocations=5494 (full 802):
+ garbage-first heap   total 47251456K, used 7797435K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 20 young (655360K), 20 survivors (655360K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.84 sys=0.00, real=0.39 secs] 
+{Heap before GC invocations=5494 (full 802):
+ garbage-first heap   total 47251456K, used 7797435K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 20 young (655360K), 20 survivors (655360K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:29:09.360+0800: 114440.349: [GC concurrent-root-region-scan-start]
+2021-08-25T11:29:09.360+0800: 114440.349: [Full GC (Metadata GC Threshold) 2021-08-25T11:29:09.455+0800: 114440.444: [GC concurrent-root-region-scan-end, 0.0943944 secs]
+2021-08-25T11:29:09.455+0800: 114440.444: [GC concurrent-mark-start]
+ 7614M->6956M(46144M), 4.9396837 secs]
+   [Eden: 0.0B(1664.0M)->0.0B(2304.0M) Survivors: 640.0M->0.0B Heap: 7614.7M(46144.0M)->6956.7M(46144.0M)], [Metaspace: 1792694K->291615K(698368K)]
+Heap after GC invocations=5495 (full 803):
+ garbage-first heap   total 47251456K, used 7123648K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291615K, capacity 309629K, committed 698176K, reserved 698368K
+}
+ [Times: user=5.40 sys=0.15, real=4.94 secs] 
+2021-08-25T11:29:14.300+0800: 114445.290: Total time for which application threads were stopped: 5.3381677 seconds, Stopping threads took: 0.0004667 seconds
+2021-08-25T11:29:14.306+0800: 114445.295: Total time for which application threads were stopped: 0.0056906 seconds, Stopping threads took: 0.0001935 seconds
+2021-08-25T11:29:14.306+0800: 114445.295: [GC concurrent-mark-abort]
+2021-08-25T11:29:14.312+0800: 114445.301: Total time for which application threads were stopped: 0.0054288 seconds, Stopping threads took: 0.0002606 seconds
+2021-08-25T11:29:14.317+0800: 114445.306: Total time for which application threads were stopped: 0.0053044 seconds, Stopping threads took: 0.0002410 seconds
+2021-08-25T11:29:14.322+0800: 114445.311: Total time for which application threads were stopped: 0.0049823 seconds, Stopping threads took: 0.0001520 seconds
+2021-08-25T11:29:14.327+0800: 114445.316: Total time for which application threads were stopped: 0.0048047 seconds, Stopping threads took: 0.0001085 seconds
+2021-08-25T11:29:14.348+0800: 114445.337: Total time for which application threads were stopped: 0.0206510 seconds, Stopping threads took: 0.0147855 seconds
+2021-08-25T11:29:14.354+0800: 114445.343: Total time for which application threads were stopped: 0.0055523 seconds, Stopping threads took: 0.0002627 seconds
+2021-08-25T11:29:14.359+0800: 114445.348: Total time for which application threads were stopped: 0.0053578 seconds, Stopping threads took: 0.0002780 seconds
+2021-08-25T11:29:14.364+0800: 114445.353: Total time for which application threads were stopped: 0.0050472 seconds, Stopping threads took: 0.0001129 seconds
+2021-08-25T11:29:14.369+0800: 114445.358: Total time for which application threads were stopped: 0.0049637 seconds, Stopping threads took: 0.0001250 seconds
+2021-08-25T11:29:14.374+0800: 114445.363: Total time for which application threads were stopped: 0.0048731 seconds, Stopping threads took: 0.0001379 seconds
+2021-08-25T11:29:14.379+0800: 114445.368: Total time for which application threads were stopped: 0.0048131 seconds, Stopping threads took: 0.0001299 seconds
+2021-08-25T11:29:14.384+0800: 114445.373: Total time for which application threads were stopped: 0.0047352 seconds, Stopping threads took: 0.0001284 seconds
+2021-08-25T11:29:14.389+0800: 114445.378: Total time for which application threads were stopped: 0.0047552 seconds, Stopping threads took: 0.0001872 seconds
+2021-08-25T11:29:14.393+0800: 114445.382: Total time for which application threads were stopped: 0.0046781 seconds, Stopping threads took: 0.0001756 seconds
+2021-08-25T11:29:14.398+0800: 114445.387: Total time for which application threads were stopped: 0.0046014 seconds, Stopping threads took: 0.0001364 seconds
+2021-08-25T11:29:14.403+0800: 114445.392: Total time for which application threads were stopped: 0.0045559 seconds, Stopping threads took: 0.0001300 seconds
+2021-08-25T11:29:14.407+0800: 114445.396: Total time for which application threads were stopped: 0.0045586 seconds, Stopping threads took: 0.0001377 seconds
+2021-08-25T11:29:14.430+0800: 114445.419: Total time for which application threads were stopped: 0.0230012 seconds, Stopping threads took: 0.0173108 seconds
+2021-08-25T11:29:14.436+0800: 114445.425: Total time for which application threads were stopped: 0.0055243 seconds, Stopping threads took: 0.0001374 seconds
+2021-08-25T11:29:14.441+0800: 114445.430: Total time for which application threads were stopped: 0.0053169 seconds, Stopping threads took: 0.0001277 seconds
+2021-08-25T11:29:14.446+0800: 114445.435: Total time for which application threads were stopped: 0.0051445 seconds, Stopping threads took: 0.0001279 seconds
+2021-08-25T11:29:14.451+0800: 114445.440: Total time for which application threads were stopped: 0.0049754 seconds, Stopping threads took: 0.0001318 seconds
+2021-08-25T11:29:14.456+0800: 114445.445: Total time for which application threads were stopped: 0.0049142 seconds, Stopping threads took: 0.0001785 seconds
+2021-08-25T11:29:15.463+0800: 114446.452: Total time for which application threads were stopped: 0.0061977 seconds, Stopping threads took: 0.0005018 seconds
+{Heap before GC invocations=5495 (full 803):
+ garbage-first heap   total 47251456K, used 9482944K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 543860K, capacity 609974K, committed 698176K, reserved 698368K
+2021-08-25T11:29:15.859+0800: 114446.848: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  241870240 bytes,  241870240 total
+- age   2:   65656792 bytes,  307527032 total
+- age   3:   69087392 bytes,  376614424 total
+, 0.1850167 secs]
+   [Parallel Time: 160.7 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114446849.2, Avg: 114446849.3, Max: 114446849.3, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.1, Avg: 11.5, Max: 159.8, Diff: 158.6, Sum: 184.4]
+      [Update RS (ms): Min: 0.0, Avg: 1.0, Max: 2.1, Diff: 2.1, Sum: 16.3]
+         [Processed Buffers: Min: 0, Avg: 25.4, Max: 80, Diff: 80, Sum: 406]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 2.2, Max: 3.3, Diff: 3.3, Sum: 35.0]
+      [Termination (ms): Min: 0.0, Avg: 145.4, Max: 155.5, Diff: 155.5, Sum: 2325.9]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 159.7, Avg: 160.1, Max: 160.6, Diff: 0.9, Sum: 2562.1]
+      [GC Worker End (ms): Min: 114447009.0, Avg: 114447009.4, Max: 114447009.8, Diff: 0.9]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 24.1 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 22.0 ms]
+      [Ref Enq: 0.1 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 9260.7M(46144.0M)->7244.7M(46144.0M)]
+Heap after GC invocations=5496 (full 803):
+ garbage-first heap   total 47251456K, used 7418577K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 543860K, capacity 609974K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.51 sys=0.02, real=0.18 secs] 
+2021-08-25T11:29:16.045+0800: 114447.034: Total time for which application threads were stopped: 0.1915225 seconds, Stopping threads took: 0.0004942 seconds
+{Heap before GC invocations=5496 (full 803):
+ garbage-first heap   total 47251456K, used 9482961K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 793816K, capacity 907596K, committed 907776K, reserved 909312K
+2021-08-25T11:29:17.257+0800: 114448.246: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:  106905392 bytes,  106905392 total
+, 0.2888922 secs]
+   [Parallel Time: 265.8 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114448246.2, Avg: 114448246.3, Max: 114448246.3, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 18.2, Max: 265.6, Diff: 264.4, Sum: 291.2]
+      [Update RS (ms): Min: 0.0, Avg: 0.9, Max: 1.4, Diff: 1.4, Sum: 15.0]
+         [Processed Buffers: Min: 0, Avg: 15.7, Max: 47, Diff: 47, Sum: 251]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.4]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 3.0, Max: 4.0, Diff: 4.0, Sum: 48.5]
+      [Termination (ms): Min: 0.0, Avg: 243.3, Max: 259.6, Diff: 259.6, Sum: 3893.6]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.3]
+      [GC Worker Total (ms): Min: 265.5, Avg: 265.6, Max: 265.6, Diff: 0.1, Sum: 4249.0]
+      [GC Worker End (ms): Min: 114448511.8, Avg: 114448511.8, Max: 114448511.9, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 22.9 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.3 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27424.0M) Survivors: 288.0M->256.0M Heap: 9260.7M(46144.0M)->7212.4M(46144.0M)]
+Heap after GC invocations=5497 (full 803):
+ garbage-first heap   total 47251456K, used 7385449K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 8 young (262144K), 8 survivors (262144K)
+ Metaspace       used 793816K, capacity 907596K, committed 907776K, reserved 909312K
+}
+ [Times: user=4.14 sys=0.02, real=0.29 secs] 
+2021-08-25T11:29:17.546+0800: 114448.535: Total time for which application threads were stopped: 0.2955233 seconds, Stopping threads took: 0.0005444 seconds
+2021-08-25T11:29:19.552+0800: 114450.541: Total time for which application threads were stopped: 0.0061320 seconds, Stopping threads took: 0.0005205 seconds
+{Heap before GC invocations=5497 (full 803):
+ garbage-first heap   total 47251456K, used 16134505K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 276 young (9043968K), 8 survivors (262144K)
+ Metaspace       used 1792695K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:29:22.333+0800: 114453.322: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:   71756904 bytes,   71756904 total
+- age   2:   91487624 bytes,  163244528 total
+, 0.3881254 secs]
+   [Parallel Time: 349.4 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114453414.8, Avg: 114453414.9, Max: 114453415.0, Diff: 0.2]
+      [Ext Root Scanning (ms): Min: 247.5, Avg: 248.1, Max: 248.3, Diff: 0.9, Sum: 3970.1]
+      [Update RS (ms): Min: 0.7, Avg: 1.7, Max: 2.6, Diff: 1.9, Sum: 27.4]
+         [Processed Buffers: Min: 1, Avg: 24.2, Max: 120, Diff: 119, Sum: 388]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.2, Diff: 0.2, Sum: 1.1]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 6.1, Avg: 7.1, Max: 8.6, Diff: 2.5, Sum: 113.1]
+      [Termination (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.1]
+         [Termination Attempts: Min: 1, Avg: 2.5, Max: 6, Diff: 5, Sum: 40]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 1.1]
+      [GC Worker Total (ms): Min: 257.0, Avg: 257.1, Max: 257.2, Diff: 0.2, Sum: 4112.9]
+      [GC Worker End (ms): Min: 114453671.9, Avg: 114453672.0, Max: 114453672.0, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.4 ms]
+   [Other: 38.3 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 36.0 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.4 ms]
+   [Eden: 8576.0M(27424.0M)->0.0B(1632.0M) Survivors: 256.0M->672.0M Heap: 15758.9M(46144.0M)->7614.5M(46144.0M)]
+Heap after GC invocations=5498 (full 803):
+ garbage-first heap   total 47251456K, used 7797211K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 21 young (688128K), 21 survivors (688128K)
+ Metaspace       used 1792695K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.86 sys=0.00, real=0.39 secs] 
+{Heap before GC invocations=5498 (full 803):
+ garbage-first heap   total 47251456K, used 7797211K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 21 young (688128K), 21 survivors (688128K)
+ Metaspace       used 1792695K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:29:22.721+0800: 114453.710: [GC concurrent-root-region-scan-start]
+2021-08-25T11:29:22.721+0800: 114453.710: [Full GC (Metadata GC Threshold) 2021-08-25T11:29:22.815+0800: 114453.804: [GC concurrent-root-region-scan-end, 0.0939669 secs]
+2021-08-25T11:29:22.815+0800: 114453.804: [GC concurrent-mark-start]
+ 7614M->6956M(46144M), 4.5989750 secs]
+   [Eden: 0.0B(1632.0M)->0.0B(2304.0M) Survivors: 672.0M->0.0B Heap: 7614.5M(46144.0M)->6956.9M(46144.0M)], [Metaspace: 1792695K->291611K(698368K)]
+Heap after GC invocations=5499 (full 804):
+ garbage-first heap   total 47251456K, used 7123864K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291611K, capacity 309622K, committed 698176K, reserved 698368K
+}
+ [Times: user=5.08 sys=0.14, real=4.60 secs] 
+2021-08-25T11:29:27.321+0800: 114458.310: Total time for which application threads were stopped: 4.9939914 seconds, Stopping threads took: 0.0004472 seconds
+2021-08-25T11:29:27.327+0800: 114458.316: Total time for which application threads were stopped: 0.0060434 seconds, Stopping threads took: 0.0002221 seconds
+2021-08-25T11:29:27.327+0800: 114458.316: [GC concurrent-mark-abort]
+2021-08-25T11:29:27.333+0800: 114458.322: Total time for which application threads were stopped: 0.0056798 seconds, Stopping threads took: 0.0001720 seconds
+2021-08-25T11:29:27.338+0800: 114458.327: Total time for which application threads were stopped: 0.0054797 seconds, Stopping threads took: 0.0001848 seconds
+2021-08-25T11:29:27.344+0800: 114458.333: Total time for which application threads were stopped: 0.0052893 seconds, Stopping threads took: 0.0001346 seconds
+2021-08-25T11:29:27.349+0800: 114458.338: Total time for which application threads were stopped: 0.0054961 seconds, Stopping threads took: 0.0004058 seconds
+2021-08-25T11:29:27.354+0800: 114458.343: Total time for which application threads were stopped: 0.0051771 seconds, Stopping threads took: 0.0001285 seconds
+2021-08-25T11:29:27.381+0800: 114458.370: Total time for which application threads were stopped: 0.0262603 seconds, Stopping threads took: 0.0204224 seconds
+2021-08-25T11:29:27.387+0800: 114458.376: Total time for which application threads were stopped: 0.0057609 seconds, Stopping threads took: 0.0001468 seconds
+2021-08-25T11:29:27.394+0800: 114458.383: Total time for which application threads were stopped: 0.0065121 seconds, Stopping threads took: 0.0010789 seconds
+2021-08-25T11:29:27.400+0800: 114458.389: Total time for which application threads were stopped: 0.0056298 seconds, Stopping threads took: 0.0003032 seconds
+2021-08-25T11:29:27.405+0800: 114458.394: Total time for which application threads were stopped: 0.0053784 seconds, Stopping threads took: 0.0001716 seconds
+2021-08-25T11:29:27.410+0800: 114458.399: Total time for which application threads were stopped: 0.0052415 seconds, Stopping threads took: 0.0001341 seconds
+2021-08-25T11:29:27.416+0800: 114458.405: Total time for which application threads were stopped: 0.0052011 seconds, Stopping threads took: 0.0001455 seconds
+2021-08-25T11:29:27.421+0800: 114458.410: Total time for which application threads were stopped: 0.0052022 seconds, Stopping threads took: 0.0002519 seconds
+2021-08-25T11:29:27.426+0800: 114458.415: Total time for which application threads were stopped: 0.0050709 seconds, Stopping threads took: 0.0001551 seconds
+2021-08-25T11:29:27.431+0800: 114458.420: Total time for which application threads were stopped: 0.0051280 seconds, Stopping threads took: 0.0001596 seconds
+2021-08-25T11:29:27.436+0800: 114458.425: Total time for which application threads were stopped: 0.0051393 seconds, Stopping threads took: 0.0001277 seconds
+2021-08-25T11:29:27.441+0800: 114458.431: Total time for which application threads were stopped: 0.0052385 seconds, Stopping threads took: 0.0001791 seconds
+2021-08-25T11:29:27.488+0800: 114458.477: Total time for which application threads were stopped: 0.0463746 seconds, Stopping threads took: 0.0404575 seconds
+2021-08-25T11:29:27.494+0800: 114458.483: Total time for which application threads were stopped: 0.0057163 seconds, Stopping threads took: 0.0001575 seconds
+2021-08-25T11:29:27.499+0800: 114458.488: Total time for which application threads were stopped: 0.0055973 seconds, Stopping threads took: 0.0002867 seconds
+2021-08-25T11:29:27.505+0800: 114458.494: Total time for which application threads were stopped: 0.0052500 seconds, Stopping threads took: 0.0001249 seconds
+2021-08-25T11:29:27.510+0800: 114458.499: Total time for which application threads were stopped: 0.0052095 seconds, Stopping threads took: 0.0001617 seconds
+2021-08-25T11:29:27.515+0800: 114458.504: Total time for which application threads were stopped: 0.0051240 seconds, Stopping threads took: 0.0001894 seconds
+2021-08-25T11:29:28.521+0800: 114459.510: Total time for which application threads were stopped: 0.0061154 seconds, Stopping threads took: 0.0004973 seconds
+{Heap before GC invocations=5499 (full 804):
+ garbage-first heap   total 47251456K, used 9483160K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 579285K, capacity 652154K, committed 698176K, reserved 698368K
+2021-08-25T11:29:28.993+0800: 114459.982: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  270602008 bytes,  270602008 total
+- age   2:   54643808 bytes,  325245816 total
+- age   3:   83261264 bytes,  408507080 total
+, 0.2056821 secs]
+   [Parallel Time: 181.4 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114459982.4, Avg: 114459982.5, Max: 114459982.6, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 12.8, Max: 181.2, Diff: 180.0, Sum: 205.1]
+      [Update RS (ms): Min: 0.0, Avg: 0.6, Max: 1.3, Diff: 1.3, Sum: 9.1]
+         [Processed Buffers: Min: 0, Avg: 17.1, Max: 43, Diff: 43, Sum: 274]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 0.8, Max: 1.3, Diff: 1.3, Sum: 12.4]
+      [Termination (ms): Min: 0.0, Avg: 167.0, Max: 178.3, Diff: 178.3, Sum: 2672.1]
+         [Termination Attempts: Min: 1, Avg: 1.8, Max: 2, Diff: 1, Sum: 29]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.3]
+      [GC Worker Total (ms): Min: 181.1, Avg: 181.2, Max: 181.3, Diff: 0.1, Sum: 2899.1]
+      [GC Worker End (ms): Min: 114460163.7, Avg: 114460163.7, Max: 114460163.7, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 24.1 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 22.2 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 9260.9M(46144.0M)->7244.9M(46144.0M)]
+Heap after GC invocations=5500 (full 804):
+ garbage-first heap   total 47251456K, used 7418798K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 579285K, capacity 652154K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.83 sys=0.02, real=0.21 secs] 
+2021-08-25T11:29:29.199+0800: 114460.188: Total time for which application threads were stopped: 0.2122301 seconds, Stopping threads took: 0.0005097 seconds
+2021-08-25T11:29:30.205+0800: 114461.194: Total time for which application threads were stopped: 0.0063034 seconds, Stopping threads took: 0.0005379 seconds
+{Heap before GC invocations=5500 (full 804):
+ garbage-first heap   total 47251456K, used 9483182K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 825788K, capacity 945667K, committed 945920K, reserved 946176K
+2021-08-25T11:29:30.433+0800: 114461.422: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:   64231888 bytes,   64231888 total
+, 0.3124555 secs]
+   [Parallel Time: 288.7 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114461422.6, Avg: 114461422.6, Max: 114461422.7, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.3, Avg: 19.7, Max: 288.5, Diff: 287.3, Sum: 314.8]
+      [Update RS (ms): Min: 0.0, Avg: 0.8, Max: 1.8, Diff: 1.8, Sum: 12.5]
+         [Processed Buffers: Min: 0, Avg: 16.8, Max: 116, Diff: 116, Sum: 269]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.3]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 2.0, Max: 2.9, Diff: 2.9, Sum: 32.2]
+      [Termination (ms): Min: 0.0, Avg: 266.0, Max: 283.8, Diff: 283.8, Sum: 4256.5]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 288.5, Avg: 288.5, Max: 288.6, Diff: 0.1, Sum: 4616.4]
+      [GC Worker End (ms): Min: 114461711.2, Avg: 114461711.2, Max: 114461711.2, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 23.5 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.7 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27488.0M) Survivors: 288.0M->192.0M Heap: 9260.9M(46144.0M)->7129.1M(46144.0M)]
+Heap after GC invocations=5501 (full 804):
+ garbage-first heap   total 47251456K, used 7300173K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 6 young (196608K), 6 survivors (196608K)
+ Metaspace       used 825788K, capacity 945667K, committed 945920K, reserved 946176K
+}
+ [Times: user=4.39 sys=0.01, real=0.32 secs] 
+2021-08-25T11:29:30.746+0800: 114461.735: Total time for which application threads were stopped: 0.3191918 seconds, Stopping threads took: 0.0005074 seconds
+2021-08-25T11:29:31.752+0800: 114462.741: Total time for which application threads were stopped: 0.0061417 seconds, Stopping threads took: 0.0005097 seconds
+{Heap before GC invocations=5501 (full 804):
+ garbage-first heap   total 47251456K, used 15852621K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 268 young (8781824K), 6 survivors (196608K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:29:35.423+0800: 114466.412: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:   78272224 bytes,   78272224 total
+- age   2:   57588848 bytes,  135861072 total
+, 0.3869296 secs]
+   [Parallel Time: 349.6 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114466505.7, Avg: 114466505.8, Max: 114466505.8, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 248.6, Avg: 248.7, Max: 248.9, Diff: 0.3, Sum: 3979.3]
+      [Update RS (ms): Min: 0.8, Avg: 1.7, Max: 2.4, Diff: 1.7, Sum: 26.5]
+         [Processed Buffers: Min: 2, Avg: 24.5, Max: 95, Diff: 93, Sum: 392]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 0.9]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 5.2, Avg: 5.9, Max: 6.8, Diff: 1.6, Sum: 93.8]
+      [Termination (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.3]
+         [Termination Attempts: Min: 1, Avg: 3.4, Max: 5, Diff: 4, Sum: 54]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 0.8]
+      [GC Worker Total (ms): Min: 256.3, Avg: 256.3, Max: 256.4, Diff: 0.2, Sum: 4101.5]
+      [GC Worker End (ms): Min: 114466762.1, Avg: 114466762.1, Max: 114466762.2, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.5 ms]
+   [Other: 36.8 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 34.6 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.4 ms]
+   [Eden: 8384.0M(27488.0M)->0.0B(1792.0M) Survivors: 192.0M->512.0M Heap: 15482.6M(46144.0M)->7452.1M(46144.0M)]
+Heap after GC invocations=5502 (full 804):
+ garbage-first heap   total 47251456K, used 7630956K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 16 young (524288K), 16 survivors (524288K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.87 sys=0.00, real=0.39 secs] 
+{Heap before GC invocations=5502 (full 804):
+ garbage-first heap   total 47251456K, used 7630956K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 16 young (524288K), 16 survivors (524288K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:29:35.810+0800: 114466.799: [GC concurrent-root-region-scan-start]
+2021-08-25T11:29:35.810+0800: 114466.799: [Full GC (Metadata GC Threshold) 2021-08-25T11:29:35.902+0800: 114466.892: [GC concurrent-root-region-scan-end, 0.0924334 secs]
+2021-08-25T11:29:35.902+0800: 114466.892: [GC concurrent-mark-start]
+ 7452M->6951M(46144M), 3.9999879 secs]
+   [Eden: 0.0B(1792.0M)->0.0B(2304.0M) Survivors: 512.0M->0.0B Heap: 7452.1M(46144.0M)->6951.8M(46144.0M)], [Metaspace: 1792694K->291616K(698368K)]
+Heap after GC invocations=5503 (full 805):
+ garbage-first heap   total 47251456K, used 7118650K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291616K, capacity 309630K, committed 698176K, reserved 698368K
+}
+ [Times: user=4.47 sys=0.16, real=4.00 secs] 
+2021-08-25T11:29:39.811+0800: 114470.800: Total time for which application threads were stopped: 4.3938954 seconds, Stopping threads took: 0.0004959 seconds
+2021-08-25T11:29:39.817+0800: 114470.806: Total time for which application threads were stopped: 0.0059919 seconds, Stopping threads took: 0.0002213 seconds
+2021-08-25T11:29:39.817+0800: 114470.806: [GC concurrent-mark-abort]
+2021-08-25T11:29:39.824+0800: 114470.813: Total time for which application threads were stopped: 0.0062481 seconds, Stopping threads took: 0.0006488 seconds
+2021-08-25T11:29:39.829+0800: 114470.818: Total time for which application threads were stopped: 0.0054675 seconds, Stopping threads took: 0.0001446 seconds
+2021-08-25T11:29:39.835+0800: 114470.824: Total time for which application threads were stopped: 0.0052798 seconds, Stopping threads took: 0.0001318 seconds
+2021-08-25T11:29:39.840+0800: 114470.829: Total time for which application threads were stopped: 0.0051127 seconds, Stopping threads took: 0.0001121 seconds
+2021-08-25T11:29:39.845+0800: 114470.834: Total time for which application threads were stopped: 0.0050046 seconds, Stopping threads took: 0.0001388 seconds
+2021-08-25T11:29:39.850+0800: 114470.839: Total time for which application threads were stopped: 0.0050506 seconds, Stopping threads took: 0.0002340 seconds
+2021-08-25T11:29:39.855+0800: 114470.844: Total time for which application threads were stopped: 0.0049432 seconds, Stopping threads took: 0.0001752 seconds
+2021-08-25T11:29:39.860+0800: 114470.849: Total time for which application threads were stopped: 0.0048452 seconds, Stopping threads took: 0.0001470 seconds
+2021-08-25T11:29:39.882+0800: 114470.871: Total time for which application threads were stopped: 0.0221009 seconds, Stopping threads took: 0.0164058 seconds
+2021-08-25T11:29:39.887+0800: 114470.877: Total time for which application threads were stopped: 0.0055676 seconds, Stopping threads took: 0.0001381 seconds
+2021-08-25T11:29:39.893+0800: 114470.882: Total time for which application threads were stopped: 0.0053617 seconds, Stopping threads took: 0.0001712 seconds
+2021-08-25T11:29:39.898+0800: 114470.887: Total time for which application threads were stopped: 0.0051747 seconds, Stopping threads took: 0.0001289 seconds
+2021-08-25T11:29:39.903+0800: 114470.892: Total time for which application threads were stopped: 0.0050353 seconds, Stopping threads took: 0.0001545 seconds
+2021-08-25T11:29:39.908+0800: 114470.897: Total time for which application threads were stopped: 0.0049407 seconds, Stopping threads took: 0.0001572 seconds
+2021-08-25T11:29:39.913+0800: 114470.902: Total time for which application threads were stopped: 0.0049276 seconds, Stopping threads took: 0.0001579 seconds
+2021-08-25T11:29:39.918+0800: 114470.907: Total time for which application threads were stopped: 0.0049108 seconds, Stopping threads took: 0.0001850 seconds
+2021-08-25T11:29:39.923+0800: 114470.912: Total time for which application threads were stopped: 0.0047657 seconds, Stopping threads took: 0.0001323 seconds
+2021-08-25T11:29:39.928+0800: 114470.917: Total time for which application threads were stopped: 0.0047415 seconds, Stopping threads took: 0.0001290 seconds
+2021-08-25T11:29:39.932+0800: 114470.921: Total time for which application threads were stopped: 0.0046966 seconds, Stopping threads took: 0.0001433 seconds
+2021-08-25T11:29:39.937+0800: 114470.926: Total time for which application threads were stopped: 0.0046409 seconds, Stopping threads took: 0.0001374 seconds
+2021-08-25T11:29:39.942+0800: 114470.931: Total time for which application threads were stopped: 0.0045732 seconds, Stopping threads took: 0.0001372 seconds
+2021-08-25T11:29:39.946+0800: 114470.935: Total time for which application threads were stopped: 0.0045623 seconds, Stopping threads took: 0.0001362 seconds
+2021-08-25T11:29:40.953+0800: 114471.942: Total time for which application threads were stopped: 0.0064498 seconds, Stopping threads took: 0.0005255 seconds
+{Heap before GC invocations=5503 (full 805):
+ garbage-first heap   total 47251456K, used 9477946K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 552045K, capacity 619720K, committed 698176K, reserved 698368K
+2021-08-25T11:29:41.301+0800: 114472.290: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  259464960 bytes,  259464960 total
+- age   2:   61172696 bytes,  320637656 total
+- age   3:   51970368 bytes,  372608024 total
+, 0.1885922 secs]
+   [Parallel Time: 164.8 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114472291.3, Avg: 114472291.3, Max: 114472291.4, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 11.8, Max: 164.7, Diff: 163.5, Sum: 188.7]
+      [Update RS (ms): Min: 0.0, Avg: 0.9, Max: 2.0, Diff: 2.0, Sum: 14.2]
+         [Processed Buffers: Min: 0, Avg: 22.6, Max: 98, Diff: 98, Sum: 361]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 1.6, Max: 2.4, Diff: 2.4, Sum: 25.8]
+      [Termination (ms): Min: 0.0, Avg: 150.4, Max: 160.4, Diff: 160.4, Sum: 2405.7]
+         [Termination Attempts: Min: 1, Avg: 3.8, Max: 7, Diff: 6, Sum: 60]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 164.6, Avg: 164.7, Max: 164.7, Diff: 0.1, Sum: 2634.8]
+      [GC Worker End (ms): Min: 114472456.0, Avg: 114472456.0, Max: 114472456.0, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 23.5 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.6 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 9255.8M(46144.0M)->7239.8M(46144.0M)]
+Heap after GC invocations=5504 (full 805):
+ garbage-first heap   total 47251456K, used 7413585K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 552045K, capacity 619720K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.59 sys=0.00, real=0.19 secs] 
+2021-08-25T11:29:41.491+0800: 114472.480: Total time for which application threads were stopped: 0.1952553 seconds, Stopping threads took: 0.0004947 seconds
+{Heap before GC invocations=5504 (full 805):
+ garbage-first heap   total 47251456K, used 9477969K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 801705K, capacity 916990K, committed 916992K, reserved 917504K
+2021-08-25T11:29:42.693+0800: 114473.682: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:   89087776 bytes,   89087776 total
+, 0.2948736 secs]
+   [Parallel Time: 272.1 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114473682.4, Avg: 114473682.5, Max: 114473682.5, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 18.6, Max: 271.9, Diff: 270.7, Sum: 297.3]
+      [Update RS (ms): Min: 0.0, Avg: 0.9, Max: 1.7, Diff: 1.7, Sum: 13.8]
+         [Processed Buffers: Min: 0, Avg: 16.1, Max: 80, Diff: 80, Sum: 257]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.3]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 2.7, Max: 3.9, Diff: 3.9, Sum: 42.5]
+      [Termination (ms): Min: 0.0, Avg: 249.8, Max: 266.4, Diff: 266.4, Sum: 3996.4]
+         [Termination Attempts: Min: 1, Avg: 2.8, Max: 5, Diff: 4, Sum: 45]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 271.8, Avg: 271.9, Max: 272.0, Diff: 0.1, Sum: 4350.6]
+      [GC Worker End (ms): Min: 114473954.4, Avg: 114473954.4, Max: 114473954.4, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 22.6 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 20.9 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27456.0M) Survivors: 288.0M->224.0M Heap: 9255.8M(46144.0M)->7161.7M(46144.0M)]
+Heap after GC invocations=5505 (full 805):
+ garbage-first heap   total 47251456K, used 7333609K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 7 young (229376K), 7 survivors (229376K)
+ Metaspace       used 801705K, capacity 916990K, committed 916992K, reserved 917504K
+}
+ [Times: user=4.24 sys=0.02, real=0.30 secs] 
+2021-08-25T11:29:42.988+0800: 114473.977: Total time for which application threads were stopped: 0.3014779 seconds, Stopping threads took: 0.0005042 seconds
+2021-08-25T11:29:45.994+0800: 114476.984: Total time for which application threads were stopped: 0.0060805 seconds, Stopping threads took: 0.0004685 seconds
+{Heap before GC invocations=5505 (full 805):
+ garbage-first heap   total 47251456K, used 15951593K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 271 young (8880128K), 7 survivors (229376K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:29:47.762+0800: 114478.751: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:   70934328 bytes,   70934328 total
+- age   2:   79922944 bytes,  150857272 total
+, 0.3878681 secs]
+   [Parallel Time: 350.2 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114478845.4, Avg: 114478845.5, Max: 114478845.6, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 247.2, Avg: 247.8, Max: 248.0, Diff: 0.7, Sum: 3964.2]
+      [Update RS (ms): Min: 0.5, Avg: 1.7, Max: 2.9, Diff: 2.4, Sum: 27.3]
+         [Processed Buffers: Min: 1, Avg: 25.3, Max: 63, Diff: 62, Sum: 405]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.2, Diff: 0.2, Sum: 0.9]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 5.7, Avg: 7.1, Max: 8.5, Diff: 2.7, Sum: 113.0]
+      [Termination (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.3]
+         [Termination Attempts: Min: 1, Avg: 6.0, Max: 11, Diff: 10, Sum: 96]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.6]
+      [GC Worker Total (ms): Min: 256.6, Avg: 256.6, Max: 256.7, Diff: 0.2, Sum: 4106.4]
+      [GC Worker End (ms): Min: 114479102.1, Avg: 114479102.1, Max: 114479102.2, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.5 ms]
+   [Other: 37.2 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 35.0 ms]
+      [Ref Enq: 0.1 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.4 ms]
+   [Eden: 8448.0M(27456.0M)->0.0B(1632.0M) Survivors: 224.0M->672.0M Heap: 15600.2M(46144.0M)->7616.5M(46144.0M)]
+Heap after GC invocations=5506 (full 805):
+ garbage-first heap   total 47251456K, used 7799332K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 21 young (688128K), 21 survivors (688128K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.87 sys=0.01, real=0.39 secs] 
+{Heap before GC invocations=5506 (full 805):
+ garbage-first heap   total 47251456K, used 7799332K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 21 young (688128K), 21 survivors (688128K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:29:48.150+0800: 114479.139: [GC concurrent-root-region-scan-start]
+2021-08-25T11:29:48.151+0800: 114479.140: [Full GC (Metadata GC Threshold) 2021-08-25T11:29:48.242+0800: 114479.231: [GC concurrent-root-region-scan-end, 0.0915947 secs]
+2021-08-25T11:29:48.242+0800: 114479.231: [GC concurrent-mark-start]
+ 7616M->6963M(46144M), 4.0235160 secs]
+   [Eden: 0.0B(1632.0M)->0.0B(2304.0M) Survivors: 672.0M->0.0B Heap: 7616.5M(46144.0M)->6963.8M(46144.0M)], [Metaspace: 1792694K->291613K(698368K)]
+Heap after GC invocations=5507 (full 806):
+ garbage-first heap   total 47251456K, used 7130965K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291613K, capacity 309625K, committed 698176K, reserved 698368K
+}
+ [Times: user=4.47 sys=0.16, real=4.02 secs] 
+2021-08-25T11:29:52.175+0800: 114483.164: Total time for which application threads were stopped: 4.4183485 seconds, Stopping threads took: 0.0004651 seconds
+2021-08-25T11:29:52.180+0800: 114483.170: Total time for which application threads were stopped: 0.0058756 seconds, Stopping threads took: 0.0002200 seconds
+2021-08-25T11:29:52.181+0800: 114483.170: [GC concurrent-mark-abort]
+2021-08-25T11:29:52.186+0800: 114483.175: Total time for which application threads were stopped: 0.0055268 seconds, Stopping threads took: 0.0001980 seconds
+2021-08-25T11:29:52.191+0800: 114483.180: Total time for which application threads were stopped: 0.0052840 seconds, Stopping threads took: 0.0001680 seconds
+2021-08-25T11:29:52.196+0800: 114483.186: Total time for which application threads were stopped: 0.0050692 seconds, Stopping threads took: 0.0001622 seconds
+2021-08-25T11:29:52.201+0800: 114483.191: Total time for which application threads were stopped: 0.0049356 seconds, Stopping threads took: 0.0002499 seconds
+2021-08-25T11:29:52.206+0800: 114483.195: Total time for which application threads were stopped: 0.0048412 seconds, Stopping threads took: 0.0002420 seconds
+2021-08-25T11:29:52.211+0800: 114483.200: Total time for which application threads were stopped: 0.0047435 seconds, Stopping threads took: 0.0002077 seconds
+2021-08-25T11:29:52.234+0800: 114483.223: Total time for which application threads were stopped: 0.0228391 seconds, Stopping threads took: 0.0171466 seconds
+2021-08-25T11:29:52.240+0800: 114483.229: Total time for which application threads were stopped: 0.0054934 seconds, Stopping threads took: 0.0001361 seconds
+2021-08-25T11:29:52.245+0800: 114483.234: Total time for which application threads were stopped: 0.0052981 seconds, Stopping threads took: 0.0001486 seconds
+2021-08-25T11:29:52.250+0800: 114483.239: Total time for which application threads were stopped: 0.0051362 seconds, Stopping threads took: 0.0002472 seconds
+2021-08-25T11:29:52.255+0800: 114483.244: Total time for which application threads were stopped: 0.0049453 seconds, Stopping threads took: 0.0001924 seconds
+2021-08-25T11:29:52.260+0800: 114483.249: Total time for which application threads were stopped: 0.0048119 seconds, Stopping threads took: 0.0001666 seconds
+2021-08-25T11:29:52.265+0800: 114483.254: Total time for which application threads were stopped: 0.0046966 seconds, Stopping threads took: 0.0001472 seconds
+2021-08-25T11:29:52.270+0800: 114483.259: Total time for which application threads were stopped: 0.0047424 seconds, Stopping threads took: 0.0002210 seconds
+2021-08-25T11:29:52.274+0800: 114483.263: Total time for which application threads were stopped: 0.0046114 seconds, Stopping threads took: 0.0001246 seconds
+2021-08-25T11:29:52.279+0800: 114483.268: Total time for which application threads were stopped: 0.0045617 seconds, Stopping threads took: 0.0002068 seconds
+2021-08-25T11:29:52.284+0800: 114483.273: Total time for which application threads were stopped: 0.0046403 seconds, Stopping threads took: 0.0001371 seconds
+2021-08-25T11:29:52.288+0800: 114483.277: Total time for which application threads were stopped: 0.0046686 seconds, Stopping threads took: 0.0002367 seconds
+2021-08-25T11:29:52.293+0800: 114483.282: Total time for which application threads were stopped: 0.0045505 seconds, Stopping threads took: 0.0001398 seconds
+2021-08-25T11:29:52.298+0800: 114483.287: Total time for which application threads were stopped: 0.0047078 seconds, Stopping threads took: 0.0001650 seconds
+2021-08-25T11:29:52.302+0800: 114483.291: Total time for which application threads were stopped: 0.0046221 seconds, Stopping threads took: 0.0002491 seconds
+2021-08-25T11:29:52.307+0800: 114483.296: Total time for which application threads were stopped: 0.0046582 seconds, Stopping threads took: 0.0001690 seconds
+2021-08-25T11:29:52.312+0800: 114483.301: Total time for which application threads were stopped: 0.0047722 seconds, Stopping threads took: 0.0002380 seconds
+2021-08-25T11:29:52.316+0800: 114483.305: Total time for which application threads were stopped: 0.0046118 seconds, Stopping threads took: 0.0001307 seconds
+2021-08-25T11:29:52.321+0800: 114483.310: Total time for which application threads were stopped: 0.0047976 seconds, Stopping threads took: 0.0001539 seconds
+2021-08-25T11:29:53.328+0800: 114484.317: Total time for which application threads were stopped: 0.0063656 seconds, Stopping threads took: 0.0005012 seconds
+{Heap before GC invocations=5507 (full 806):
+ garbage-first heap   total 47251456K, used 9490261K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 578538K, capacity 651265K, committed 698176K, reserved 698368K
+2021-08-25T11:29:53.806+0800: 114484.795: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  276801696 bytes,  276801696 total
+- age   2:   55006000 bytes,  331807696 total
+- age   3:   70656584 bytes,  402464280 total
+, 0.2075528 secs]
+   [Parallel Time: 182.6 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114484795.4, Avg: 114484795.5, Max: 114484795.6, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 13.0, Max: 182.5, Diff: 181.3, Sum: 207.3]
+      [Update RS (ms): Min: 0.0, Avg: 0.7, Max: 1.5, Diff: 1.5, Sum: 10.6]
+         [Processed Buffers: Min: 0, Avg: 18.6, Max: 31, Diff: 31, Sum: 298]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 1.2, Max: 2.0, Diff: 2.0, Sum: 18.9]
+      [Termination (ms): Min: 0.0, Avg: 167.7, Max: 179.0, Diff: 179.0, Sum: 2682.5]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 182.4, Avg: 182.5, Max: 182.5, Diff: 0.1, Sum: 2919.8]
+      [GC Worker End (ms): Min: 114484978.0, Avg: 114484978.0, Max: 114484978.0, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 24.7 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 22.7 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 9267.8M(46144.0M)->7251.9M(46144.0M)]
+Heap after GC invocations=5508 (full 806):
+ garbage-first heap   total 47251456K, used 7425896K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 578538K, capacity 651265K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.87 sys=0.00, real=0.20 secs] 
+2021-08-25T11:29:54.014+0800: 114485.003: Total time for which application threads were stopped: 0.2141479 seconds, Stopping threads took: 0.0005074 seconds
+2021-08-25T11:29:55.020+0800: 114486.009: Total time for which application threads were stopped: 0.0062374 seconds, Stopping threads took: 0.0005299 seconds
+{Heap before GC invocations=5508 (full 806):
+ garbage-first heap   total 47251456K, used 9490280K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 814048K, capacity 931686K, committed 931840K, reserved 931840K
+2021-08-25T11:29:55.163+0800: 114486.152: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:   75102536 bytes,   75102536 total
+, 0.2947287 secs]
+   [Parallel Time: 272.0 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114486153.0, Avg: 114486153.0, Max: 114486153.1, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.1, Avg: 18.5, Max: 271.8, Diff: 270.7, Sum: 296.1]
+      [Update RS (ms): Min: 0.0, Avg: 0.8, Max: 1.9, Diff: 1.9, Sum: 12.4]
+         [Processed Buffers: Min: 0, Avg: 16.2, Max: 69, Diff: 69, Sum: 260]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.3]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 2.0, Max: 3.1, Diff: 3.1, Sum: 31.9]
+      [Termination (ms): Min: 0.0, Avg: 250.5, Max: 267.2, Diff: 267.2, Sum: 4007.8]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.3]
+      [GC Worker Total (ms): Min: 271.7, Avg: 271.8, Max: 271.9, Diff: 0.1, Sum: 4348.8]
+      [GC Worker End (ms): Min: 114486424.8, Avg: 114486424.8, Max: 114486424.9, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 22.5 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 20.9 ms]
+      [Ref Enq: 0.1 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27456.0M) Survivors: 288.0M->224.0M Heap: 9267.9M(46144.0M)->7174.2M(46144.0M)]
+Heap after GC invocations=5509 (full 806):
+ garbage-first heap   total 47251456K, used 7346429K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 7 young (229376K), 7 survivors (229376K)
+ Metaspace       used 814048K, capacity 931686K, committed 931840K, reserved 931840K
+}
+ [Times: user=4.24 sys=0.01, real=0.30 secs] 
+2021-08-25T11:29:55.459+0800: 114486.448: Total time for which application threads were stopped: 0.3012832 seconds, Stopping threads took: 0.0004815 seconds
+2021-08-25T11:29:57.465+0800: 114488.454: Total time for which application threads were stopped: 0.0061296 seconds, Stopping threads took: 0.0004840 seconds
+{Heap before GC invocations=5509 (full 806):
+ garbage-first heap   total 47251456K, used 15833341K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 267 young (8749056K), 7 survivors (229376K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:30:00.186+0800: 114491.175: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:   63697968 bytes,   63697968 total
+- age   2:   68743728 bytes,  132441696 total
+, 0.3912721 secs]
+   [Parallel Time: 353.6 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114491269.7, Avg: 114491269.8, Max: 114491269.9, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 251.3, Avg: 251.4, Max: 251.6, Diff: 0.3, Sum: 4021.9]
+      [Update RS (ms): Min: 0.5, Avg: 1.6, Max: 2.7, Diff: 2.2, Sum: 26.4]
+         [Processed Buffers: Min: 2, Avg: 22.9, Max: 78, Diff: 76, Sum: 367]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 0.8]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 5.1, Avg: 6.0, Max: 7.2, Diff: 2.1, Sum: 96.5]
+      [Termination (ms): Min: 0.0, Avg: 0.2, Max: 0.3, Diff: 0.3, Sum: 3.6]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.5]
+      [GC Worker Total (ms): Min: 259.3, Avg: 259.4, Max: 259.4, Diff: 0.1, Sum: 4149.7]
+      [GC Worker End (ms): Min: 114491529.1, Avg: 114491529.2, Max: 114491529.2, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.5 ms]
+   [Other: 37.2 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 34.9 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.4 ms]
+   [Eden: 8320.0M(27456.0M)->0.0B(1760.0M) Survivors: 224.0M->544.0M Heap: 15481.5M(46144.0M)->7498.2M(46144.0M)]
+Heap after GC invocations=5510 (full 806):
+ garbage-first heap   total 47251456K, used 7678169K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 17 young (557056K), 17 survivors (557056K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.86 sys=0.00, real=0.39 secs] 
+{Heap before GC invocations=5510 (full 806):
+ garbage-first heap   total 47251456K, used 7678169K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 17 young (557056K), 17 survivors (557056K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:30:00.577+0800: 114491.567: [GC concurrent-root-region-scan-start]
+2021-08-25T11:30:00.578+0800: 114491.567: [Full GC (Metadata GC Threshold) 2021-08-25T11:30:00.671+0800: 114491.660: [GC concurrent-root-region-scan-end, 0.0935364 secs]
+2021-08-25T11:30:00.671+0800: 114491.660: [GC concurrent-mark-start]
+ 7498M->6966M(46144M), 4.0132227 secs]
+   [Eden: 0.0B(1760.0M)->0.0B(2304.0M) Survivors: 544.0M->0.0B Heap: 7498.2M(46144.0M)->6966.2M(46144.0M)], [Metaspace: 1792694K->291615K(698368K)]
+Heap after GC invocations=5511 (full 807):
+ garbage-first heap   total 47251456K, used 7133353K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291615K, capacity 309628K, committed 698176K, reserved 698368K
+}
+ [Times: user=4.50 sys=0.15, real=4.01 secs] 
+2021-08-25T11:30:04.591+0800: 114495.580: Total time for which application threads were stopped: 4.4115316 seconds, Stopping threads took: 0.0004911 seconds
+2021-08-25T11:30:04.597+0800: 114495.586: Total time for which application threads were stopped: 0.0058786 seconds, Stopping threads took: 0.0001930 seconds
+2021-08-25T11:30:04.603+0800: 114495.592: Total time for which application threads were stopped: 0.0055964 seconds, Stopping threads took: 0.0003038 seconds
+2021-08-25T11:30:04.603+0800: 114495.592: [GC concurrent-mark-abort]
+2021-08-25T11:30:04.608+0800: 114495.597: Total time for which application threads were stopped: 0.0053408 seconds, Stopping threads took: 0.0002574 seconds
+2021-08-25T11:30:04.613+0800: 114495.602: Total time for which application threads were stopped: 0.0050709 seconds, Stopping threads took: 0.0001371 seconds
+2021-08-25T11:30:04.618+0800: 114495.607: Total time for which application threads were stopped: 0.0049726 seconds, Stopping threads took: 0.0001217 seconds
+2021-08-25T11:30:04.623+0800: 114495.612: Total time for which application threads were stopped: 0.0048260 seconds, Stopping threads took: 0.0001191 seconds
+2021-08-25T11:30:04.628+0800: 114495.617: Total time for which application threads were stopped: 0.0047826 seconds, Stopping threads took: 0.0002111 seconds
+2021-08-25T11:30:04.652+0800: 114495.641: Total time for which application threads were stopped: 0.0224124 seconds, Stopping threads took: 0.0165821 seconds
+2021-08-25T11:30:04.657+0800: 114495.647: Total time for which application threads were stopped: 0.0057346 seconds, Stopping threads took: 0.0002770 seconds
+2021-08-25T11:30:04.663+0800: 114495.652: Total time for which application threads were stopped: 0.0053267 seconds, Stopping threads took: 0.0001156 seconds
+2021-08-25T11:30:04.668+0800: 114495.657: Total time for which application threads were stopped: 0.0051620 seconds, Stopping threads took: 0.0001214 seconds
+2021-08-25T11:30:04.673+0800: 114495.662: Total time for which application threads were stopped: 0.0050537 seconds, Stopping threads took: 0.0001086 seconds
+2021-08-25T11:30:04.678+0800: 114495.667: Total time for which application threads were stopped: 0.0049149 seconds, Stopping threads took: 0.0001218 seconds
+2021-08-25T11:30:04.683+0800: 114495.672: Total time for which application threads were stopped: 0.0047833 seconds, Stopping threads took: 0.0001055 seconds
+2021-08-25T11:30:04.704+0800: 114495.693: Total time for which application threads were stopped: 0.0212629 seconds, Stopping threads took: 0.0156831 seconds
+2021-08-25T11:30:04.710+0800: 114495.699: Total time for which application threads were stopped: 0.0058752 seconds, Stopping threads took: 0.0004705 seconds
+2021-08-25T11:30:04.715+0800: 114495.705: Total time for which application threads were stopped: 0.0052750 seconds, Stopping threads took: 0.0001431 seconds
+2021-08-25T11:30:04.738+0800: 114495.727: Total time for which application threads were stopped: 0.0225809 seconds, Stopping threads took: 0.0169331 seconds
+2021-08-25T11:30:04.744+0800: 114495.733: Total time for which application threads were stopped: 0.0055092 seconds, Stopping threads took: 0.0002010 seconds
+2021-08-25T11:30:04.749+0800: 114495.738: Total time for which application threads were stopped: 0.0052549 seconds, Stopping threads took: 0.0001386 seconds
+2021-08-25T11:30:04.754+0800: 114495.743: Total time for which application threads were stopped: 0.0052030 seconds, Stopping threads took: 0.0001516 seconds
+2021-08-25T11:30:04.759+0800: 114495.748: Total time for which application threads were stopped: 0.0051489 seconds, Stopping threads took: 0.0001406 seconds
+2021-08-25T11:30:04.764+0800: 114495.753: Total time for which application threads were stopped: 0.0050354 seconds, Stopping threads took: 0.0001326 seconds
+2021-08-25T11:30:04.769+0800: 114495.759: Total time for which application threads were stopped: 0.0049814 seconds, Stopping threads took: 0.0001245 seconds
+2021-08-25T11:30:04.774+0800: 114495.763: Total time for which application threads were stopped: 0.0048727 seconds, Stopping threads took: 0.0001114 seconds
+2021-08-25T11:30:04.779+0800: 114495.768: Total time for which application threads were stopped: 0.0048115 seconds, Stopping threads took: 0.0001267 seconds
+2021-08-25T11:30:05.785+0800: 114496.775: Total time for which application threads were stopped: 0.0061552 seconds, Stopping threads took: 0.0005000 seconds
+{Heap before GC invocations=5511 (full 807):
+ garbage-first heap   total 47251456K, used 9492649K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 545423K, capacity 611835K, committed 698176K, reserved 698368K
+2021-08-25T11:30:06.087+0800: 114497.076: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  262614768 bytes,  262614768 total
+- age   2:   52787704 bytes,  315402472 total
+- age   3:   60744216 bytes,  376146688 total
+, 0.1869170 secs]
+   [Parallel Time: 163.2 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114497077.3, Avg: 114497077.3, Max: 114497077.4, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.1, Avg: 11.7, Max: 162.8, Diff: 161.6, Sum: 187.3]
+      [Update RS (ms): Min: 0.0, Avg: 0.9, Max: 1.9, Diff: 1.9, Sum: 15.0]
+         [Processed Buffers: Min: 0, Avg: 26.3, Max: 72, Diff: 72, Sum: 421]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 1.7, Max: 2.6, Diff: 2.6, Sum: 26.7]
+      [Termination (ms): Min: 0.0, Avg: 148.4, Max: 158.7, Diff: 158.7, Sum: 2374.8]
+         [Termination Attempts: Min: 1, Avg: 2.9, Max: 5, Diff: 4, Sum: 46]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 162.7, Avg: 162.8, Max: 163.1, Diff: 0.4, Sum: 2604.2]
+      [GC Worker End (ms): Min: 114497240.0, Avg: 114497240.1, Max: 114497240.4, Diff: 0.4]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 23.5 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.5 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 9270.2M(46144.0M)->7254.2M(46144.0M)]
+Heap after GC invocations=5512 (full 807):
+ garbage-first heap   total 47251456K, used 7428282K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 545423K, capacity 611835K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.57 sys=0.00, real=0.18 secs] 
+2021-08-25T11:30:06.275+0800: 114497.264: Total time for which application threads were stopped: 0.1935179 seconds, Stopping threads took: 0.0004823 seconds
+2021-08-25T11:30:07.281+0800: 114498.270: Total time for which application threads were stopped: 0.0061625 seconds, Stopping threads took: 0.0005135 seconds
+{Heap before GC invocations=5512 (full 807):
+ garbage-first heap   total 47251456K, used 9492666K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 795967K, capacity 910157K, committed 910336K, reserved 911360K
+2021-08-25T11:30:07.477+0800: 114498.466: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:   92665136 bytes,   92665136 total
+, 0.2937061 secs]
+   [Parallel Time: 268.9 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114498467.0, Avg: 114498467.0, Max: 114498467.1, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 18.6, Max: 268.7, Diff: 267.5, Sum: 297.7]
+      [Update RS (ms): Min: 0.0, Avg: 0.9, Max: 1.7, Diff: 1.7, Sum: 13.7]
+         [Processed Buffers: Min: 0, Avg: 15.8, Max: 53, Diff: 53, Sum: 252]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.4]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 2.6, Max: 4.1, Diff: 4.1, Sum: 41.4]
+      [Termination (ms): Min: 0.0, Avg: 246.6, Max: 263.1, Diff: 263.1, Sum: 3945.9]
+         [Termination Attempts: Min: 1, Avg: 3.4, Max: 6, Diff: 5, Sum: 55]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 268.7, Avg: 268.7, Max: 268.8, Diff: 0.1, Sum: 4299.4]
+      [GC Worker End (ms): Min: 114498735.7, Avg: 114498735.7, Max: 114498735.8, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 24.6 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 21.2 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.6 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27456.0M) Survivors: 288.0M->224.0M Heap: 9270.2M(46144.0M)->7188.4M(46144.0M)]
+Heap after GC invocations=5513 (full 807):
+ garbage-first heap   total 47251456K, used 7360956K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 7 young (229376K), 7 survivors (229376K)
+ Metaspace       used 795967K, capacity 910157K, committed 910336K, reserved 911360K
+}
+ [Times: user=4.18 sys=0.01, real=0.29 secs] 
+2021-08-25T11:30:07.772+0800: 114498.761: Total time for which application threads were stopped: 0.3004788 seconds, Stopping threads took: 0.0004747 seconds
+2021-08-25T11:30:08.778+0800: 114499.767: Total time for which application threads were stopped: 0.0061706 seconds, Stopping threads took: 0.0005123 seconds
+2021-08-25T11:30:09.784+0800: 114500.773: Total time for which application threads were stopped: 0.0062695 seconds, Stopping threads took: 0.0004982 seconds
+{Heap before GC invocations=5513 (full 807):
+ garbage-first heap   total 47251456K, used 16044476K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 273 young (8945664K), 7 survivors (229376K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:30:12.672+0800: 114503.661: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:   69917688 bytes,   69917688 total
+- age   2:   79654920 bytes,  149572608 total
+, 0.4018711 secs]
+   [Parallel Time: 363.8 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114503754.0, Avg: 114503754.1, Max: 114503754.2, Diff: 0.2]
+      [Ext Root Scanning (ms): Min: 262.3, Avg: 262.9, Max: 263.2, Diff: 0.9, Sum: 4206.2]
+      [Update RS (ms): Min: 0.6, Avg: 1.6, Max: 2.7, Diff: 2.1, Sum: 26.1]
+         [Processed Buffers: Min: 3, Avg: 24.5, Max: 91, Diff: 88, Sum: 392]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.1, Diff: 0.1, Sum: 1.0]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 5.6, Avg: 6.7, Max: 7.6, Diff: 1.9, Sum: 107.7]
+      [Termination (ms): Min: 0.0, Avg: 0.2, Max: 0.2, Diff: 0.2, Sum: 2.7]
+         [Termination Attempts: Min: 1, Avg: 1.1, Max: 2, Diff: 1, Sum: 17]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.6]
+      [GC Worker Total (ms): Min: 271.4, Avg: 271.5, Max: 271.6, Diff: 0.2, Sum: 4344.2]
+      [GC Worker End (ms): Min: 114504025.6, Avg: 114504025.6, Max: 114504025.7, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.5 ms]
+   [Other: 37.6 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 35.4 ms]
+      [Ref Enq: 0.1 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.4 ms]
+   [Eden: 8512.0M(27456.0M)->0.0B(1568.0M) Survivors: 224.0M->736.0M Heap: 15697.0M(46144.0M)->7694.6M(46144.0M)]
+Heap after GC invocations=5514 (full 807):
+ garbage-first heap   total 47251456K, used 7879267K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 23 young (753664K), 23 survivors (753664K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=3.12 sys=0.01, real=0.40 secs] 
+{Heap before GC invocations=5514 (full 807):
+ garbage-first heap   total 47251456K, used 7879267K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 23 young (753664K), 23 survivors (753664K)
+ Metaspace       used 1792694K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:30:13.074+0800: 114504.063: [GC concurrent-root-region-scan-start]
+2021-08-25T11:30:13.074+0800: 114504.064: [Full GC (Metadata GC Threshold) 2021-08-25T11:30:13.187+0800: 114504.176: [GC concurrent-root-region-scan-end, 0.1129069 secs]
+2021-08-25T11:30:13.187+0800: 114504.176: [GC concurrent-mark-start]
+ 7694M->6959M(46144M), 4.0539870 secs]
+   [Eden: 0.0B(1568.0M)->0.0B(2304.0M) Survivors: 736.0M->0.0B Heap: 7694.6M(46144.0M)->6959.5M(46144.0M)], [Metaspace: 1792694K->291614K(698368K)]
+Heap after GC invocations=5515 (full 808):
+ garbage-first heap   total 47251456K, used 7126528K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291614K, capacity 309627K, committed 698176K, reserved 698368K
+}
+ [Times: user=4.52 sys=0.14, real=4.06 secs] 
+2021-08-25T11:30:17.129+0800: 114508.118: Total time for which application threads were stopped: 4.4627763 seconds, Stopping threads took: 0.0004356 seconds
+2021-08-25T11:30:17.135+0800: 114508.124: Total time for which application threads were stopped: 0.0058496 seconds, Stopping threads took: 0.0002893 seconds
+2021-08-25T11:30:17.135+0800: 114508.124: [GC concurrent-mark-abort]
+2021-08-25T11:30:17.140+0800: 114508.130: Total time for which application threads were stopped: 0.0055291 seconds, Stopping threads took: 0.0002224 seconds
+2021-08-25T11:30:17.146+0800: 114508.135: Total time for which application threads were stopped: 0.0052238 seconds, Stopping threads took: 0.0001480 seconds
+2021-08-25T11:30:17.151+0800: 114508.140: Total time for which application threads were stopped: 0.0050506 seconds, Stopping threads took: 0.0001262 seconds
+2021-08-25T11:30:17.156+0800: 114508.145: Total time for which application threads were stopped: 0.0049141 seconds, Stopping threads took: 0.0002291 seconds
+2021-08-25T11:30:17.178+0800: 114508.167: Total time for which application threads were stopped: 0.0217187 seconds, Stopping threads took: 0.0162509 seconds
+2021-08-25T11:30:17.183+0800: 114508.172: Total time for which application threads were stopped: 0.0053829 seconds, Stopping threads took: 0.0002944 seconds
+2021-08-25T11:30:17.188+0800: 114508.177: Total time for which application threads were stopped: 0.0051263 seconds, Stopping threads took: 0.0002365 seconds
+2021-08-25T11:30:17.193+0800: 114508.182: Total time for which application threads were stopped: 0.0050484 seconds, Stopping threads took: 0.0002118 seconds
+2021-08-25T11:30:17.199+0800: 114508.188: Total time for which application threads were stopped: 0.0057445 seconds, Stopping threads took: 0.0010063 seconds
+2021-08-25T11:30:17.204+0800: 114508.193: Total time for which application threads were stopped: 0.0047749 seconds, Stopping threads took: 0.0001793 seconds
+2021-08-25T11:30:17.209+0800: 114508.198: Total time for which application threads were stopped: 0.0047342 seconds, Stopping threads took: 0.0001973 seconds
+2021-08-25T11:30:17.214+0800: 114508.203: Total time for which application threads were stopped: 0.0047614 seconds, Stopping threads took: 0.0001159 seconds
+2021-08-25T11:30:17.238+0800: 114508.228: Total time for which application threads were stopped: 0.0247407 seconds, Stopping threads took: 0.0189978 seconds
+2021-08-25T11:30:17.244+0800: 114508.233: Total time for which application threads were stopped: 0.0055700 seconds, Stopping threads took: 0.0001529 seconds
+2021-08-25T11:30:17.249+0800: 114508.238: Total time for which application threads were stopped: 0.0053311 seconds, Stopping threads took: 0.0001706 seconds
+2021-08-25T11:30:17.255+0800: 114508.244: Total time for which application threads were stopped: 0.0051314 seconds, Stopping threads took: 0.0001751 seconds
+2021-08-25T11:30:17.260+0800: 114508.249: Total time for which application threads were stopped: 0.0050243 seconds, Stopping threads took: 0.0002384 seconds
+2021-08-25T11:30:17.265+0800: 114508.254: Total time for which application threads were stopped: 0.0049476 seconds, Stopping threads took: 0.0002242 seconds
+2021-08-25T11:30:17.269+0800: 114508.258: Total time for which application threads were stopped: 0.0047557 seconds, Stopping threads took: 0.0002229 seconds
+2021-08-25T11:30:17.274+0800: 114508.263: Total time for which application threads were stopped: 0.0045883 seconds, Stopping threads took: 0.0001389 seconds
+2021-08-25T11:30:17.279+0800: 114508.268: Total time for which application threads were stopped: 0.0045848 seconds, Stopping threads took: 0.0001524 seconds
+2021-08-25T11:30:17.283+0800: 114508.272: Total time for which application threads were stopped: 0.0046588 seconds, Stopping threads took: 0.0001868 seconds
+2021-08-25T11:30:17.288+0800: 114508.277: Total time for which application threads were stopped: 0.0045667 seconds, Stopping threads took: 0.0001529 seconds
+2021-08-25T11:30:17.309+0800: 114508.298: Total time for which application threads were stopped: 0.0211337 seconds, Stopping threads took: 0.0154612 seconds
+2021-08-25T11:30:17.315+0800: 114508.304: Total time for which application threads were stopped: 0.0056425 seconds, Stopping threads took: 0.0002263 seconds
+2021-08-25T11:30:18.321+0800: 114509.310: Total time for which application threads were stopped: 0.0062526 seconds, Stopping threads took: 0.0004067 seconds
+{Heap before GC invocations=5515 (full 808):
+ garbage-first heap   total 47251456K, used 9485824K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 525069K, capacity 587598K, committed 698176K, reserved 698368K
+2021-08-25T11:30:18.603+0800: 114509.593: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  274396624 bytes,  274396624 total
+- age   2:   54251136 bytes,  328647760 total
+- age   3:   70734216 bytes,  399381976 total
+, 0.1707181 secs]
+   [Parallel Time: 147.7 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114509593.4, Avg: 114509593.5, Max: 114509593.5, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 10.9, Max: 147.5, Diff: 146.4, Sum: 174.2]
+      [Update RS (ms): Min: 0.0, Avg: 9.5, Max: 11.9, Diff: 11.9, Sum: 152.7]
+         [Processed Buffers: Min: 0, Avg: 51.1, Max: 108, Diff: 108, Sum: 817]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.1]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 1.9, Max: 3.1, Diff: 3.1, Sum: 29.9]
+      [Termination (ms): Min: 0.0, Avg: 125.2, Max: 133.7, Diff: 133.7, Sum: 2003.1]
+         [Termination Attempts: Min: 1, Avg: 2.2, Max: 6, Diff: 5, Sum: 35]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 147.4, Avg: 147.5, Max: 147.6, Diff: 0.1, Sum: 2360.2]
+      [GC Worker End (ms): Min: 114509741.0, Avg: 114509741.0, Max: 114509741.0, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 22.8 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 20.8 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 9263.5M(46144.0M)->7247.5M(46144.0M)]
+Heap after GC invocations=5516 (full 808):
+ garbage-first heap   total 47251456K, used 7421456K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 525069K, capacity 587598K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.30 sys=0.02, real=0.17 secs] 
+2021-08-25T11:30:18.775+0800: 114509.764: Total time for which application threads were stopped: 0.1771867 seconds, Stopping threads took: 0.0003435 seconds
+{Heap before GC invocations=5516 (full 808):
+ garbage-first heap   total 47251456K, used 9485840K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 683793K, capacity 776590K, committed 776704K, reserved 778240K
+2021-08-25T11:30:20.073+0800: 114511.062: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:   99048672 bytes,   99048672 total
+, 0.2077654 secs]
+   [Parallel Time: 186.8 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114511063.0, Avg: 114511063.1, Max: 114511063.1, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 13.2, Max: 186.7, Diff: 185.5, Sum: 211.8]
+      [Update RS (ms): Min: 0.0, Avg: 1.3, Max: 2.4, Diff: 2.4, Sum: 21.6]
+         [Processed Buffers: Min: 0, Avg: 19.8, Max: 49, Diff: 49, Sum: 316]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.2, Diff: 0.2, Sum: 0.4]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 4.3, Max: 5.7, Diff: 5.7, Sum: 68.8]
+      [Termination (ms): Min: 0.0, Avg: 167.7, Max: 178.9, Diff: 178.9, Sum: 2683.2]
+         [Termination Attempts: Min: 1, Avg: 1.6, Max: 3, Diff: 2, Sum: 26]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 186.6, Avg: 186.6, Max: 186.7, Diff: 0.1, Sum: 2986.0]
+      [GC Worker End (ms): Min: 114511249.7, Avg: 114511249.7, Max: 114511249.7, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 20.7 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 19.0 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.2 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27392.0M) Survivors: 288.0M->288.0M Heap: 9263.5M(46144.0M)->7247.6M(46144.0M)]
+Heap after GC invocations=5517 (full 808):
+ garbage-first heap   total 47251456K, used 7421544K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 683793K, capacity 776590K, committed 776704K, reserved 778240K
+}
+ [Times: user=2.87 sys=0.02, real=0.21 secs] 
+2021-08-25T11:30:20.282+0800: 114511.271: Total time for which application threads were stopped: 0.2143050 seconds, Stopping threads took: 0.0003801 seconds
+2021-08-25T11:30:22.288+0800: 114513.277: Total time for which application threads were stopped: 0.0061140 seconds, Stopping threads took: 0.0003888 seconds
+2021-08-25T11:30:23.294+0800: 114514.283: Total time for which application threads were stopped: 0.0062376 seconds, Stopping threads took: 0.0004187 seconds
+{Heap before GC invocations=5517 (full 808):
+ garbage-first heap   total 47251456K, used 20364904K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 405 young (13271040K), 9 survivors (294912K)
+ Metaspace       used 1792697K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:30:29.221+0800: 114520.210: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:  111796256 bytes,  111796256 total
+- age   2:   72708232 bytes,  184504488 total
+, 0.3897501 secs]
+   [Parallel Time: 348.7 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114520302.2, Avg: 114520302.2, Max: 114520302.3, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 248.2, Avg: 248.3, Max: 248.5, Diff: 0.3, Sum: 3972.8]
+      [Update RS (ms): Min: 0.8, Avg: 2.4, Max: 3.2, Diff: 2.4, Sum: 37.7]
+         [Processed Buffers: Min: 3, Avg: 27.1, Max: 78, Diff: 75, Sum: 433]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.2, Diff: 0.2, Sum: 1.3]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 5.7, Avg: 6.5, Max: 8.1, Diff: 2.4, Sum: 103.4]
+      [Termination (ms): Min: 0.0, Avg: 0.1, Max: 0.3, Diff: 0.3, Sum: 2.3]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.0, Sum: 0.5]
+      [GC Worker Total (ms): Min: 257.3, Avg: 257.4, Max: 257.5, Diff: 0.2, Sum: 4118.0]
+      [GC Worker End (ms): Min: 114520559.6, Avg: 114520559.6, Max: 114520559.6, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.7 ms]
+   [Other: 40.3 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 37.9 ms]
+      [Ref Enq: 0.1 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.6 ms]
+   [Eden: 12672.0M(27392.0M)->0.0B(1632.0M) Survivors: 288.0M->672.0M Heap: 19911.6M(46144.0M)->7609.5M(46144.0M)]
+Heap after GC invocations=5518 (full 808):
+ garbage-first heap   total 47251456K, used 7792088K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 21 young (688128K), 21 survivors (688128K)
+ Metaspace       used 1792697K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.90 sys=0.00, real=0.39 secs] 
+{Heap before GC invocations=5518 (full 808):
+ garbage-first heap   total 47251456K, used 7792088K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 21 young (688128K), 21 survivors (688128K)
+ Metaspace       used 1792697K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:30:29.611+0800: 114520.600: [GC concurrent-root-region-scan-start]
+2021-08-25T11:30:29.611+0800: 114520.600: [Full GC (Metadata GC Threshold) 2021-08-25T11:30:29.701+0800: 114520.691: [GC concurrent-root-region-scan-end, 0.0903456 secs]
+2021-08-25T11:30:29.701+0800: 114520.691: [GC concurrent-mark-start]
+ 7609M->6589M(46144M), 3.6703857 secs]
+   [Eden: 0.0B(1632.0M)->0.0B(2304.0M) Survivors: 672.0M->0.0B Heap: 7609.5M(46144.0M)->6589.7M(46144.0M)], [Metaspace: 1792697K->291513K(698368K)]
+Heap after GC invocations=5519 (full 809):
+ garbage-first heap   total 47251456K, used 6747853K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291513K, capacity 309484K, committed 698176K, reserved 698368K
+}
+ [Times: user=4.01 sys=0.17, real=3.67 secs] 
+2021-08-25T11:30:33.282+0800: 114524.271: Total time for which application threads were stopped: 4.0670492 seconds, Stopping threads took: 0.0003692 seconds
+2021-08-25T11:30:33.282+0800: 114524.271: [GC concurrent-mark-abort]
+2021-08-25T11:30:33.288+0800: 114524.277: Total time for which application threads were stopped: 0.0059263 seconds, Stopping threads took: 0.0003419 seconds
+2021-08-25T11:30:33.294+0800: 114524.283: Total time for which application threads were stopped: 0.0054313 seconds, Stopping threads took: 0.0001908 seconds
+2021-08-25T11:30:34.300+0800: 114525.289: Total time for which application threads were stopped: 0.0063010 seconds, Stopping threads took: 0.0004151 seconds
+{Heap before GC invocations=5519 (full 809):
+ garbage-first heap   total 47251456K, used 9107149K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 504112K, capacity 562625K, committed 698176K, reserved 698368K
+2021-08-25T11:30:34.812+0800: 114525.801: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  305076696 bytes,  305076696 total
+- age   2:   24305672 bytes,  329382368 total
+- age   3:   49437184 bytes,  378819552 total
+, 0.1576927 secs]
+   [Parallel Time: 134.5 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114525802.2, Avg: 114525802.3, Max: 114525802.4, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 10.0, Max: 134.4, Diff: 133.2, Sum: 159.4]
+      [Update RS (ms): Min: 0.0, Avg: 1.0, Max: 2.5, Diff: 2.5, Sum: 16.0]
+         [Processed Buffers: Min: 0, Avg: 19.2, Max: 55, Diff: 55, Sum: 308]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 2.9, Max: 4.1, Diff: 4.1, Sum: 45.7]
+      [Termination (ms): Min: 0.0, Avg: 120.5, Max: 128.6, Diff: 128.6, Sum: 1928.2]
+         [Termination Attempts: Min: 1, Avg: 1.4, Max: 2, Diff: 1, Sum: 22]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 134.3, Avg: 134.4, Max: 134.4, Diff: 0.1, Sum: 2149.8]
+      [GC Worker End (ms): Min: 114525936.7, Avg: 114525936.7, Max: 114525936.7, Diff: 0.0]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 22.9 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 20.9 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 8893.7M(46144.0M)->6877.7M(46144.0M)]
+Heap after GC invocations=5520 (full 809):
+ garbage-first heap   total 47251456K, used 7042785K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 504112K, capacity 562625K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.12 sys=0.00, real=0.16 secs] 
+2021-08-25T11:30:34.971+0800: 114525.960: Total time for which application threads were stopped: 0.1642404 seconds, Stopping threads took: 0.0003775 seconds
+{Heap before GC invocations=5520 (full 809):
+ garbage-first heap   total 47251456K, used 9107169K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 688360K, capacity 782009K, committed 782080K, reserved 782336K
+2021-08-25T11:30:36.376+0800: 114527.365: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:  116701496 bytes,  116701496 total
+, 0.2083394 secs]
+   [Parallel Time: 187.2 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114527365.2, Avg: 114527365.2, Max: 114527365.3, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.1, Avg: 13.4, Max: 187.0, Diff: 185.9, Sum: 214.0]
+      [Update RS (ms): Min: 0.0, Avg: 0.8, Max: 2.2, Diff: 2.2, Sum: 12.2]
+         [Processed Buffers: Min: 0, Avg: 17.6, Max: 68, Diff: 68, Sum: 282]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.4]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 4.7, Max: 6.3, Diff: 6.2, Sum: 76.0]
+      [Termination (ms): Min: 0.0, Avg: 168.1, Max: 179.3, Diff: 179.3, Sum: 2689.1]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.4]
+      [GC Worker Total (ms): Min: 186.9, Avg: 187.0, Max: 187.1, Diff: 0.2, Sum: 2992.0]
+      [GC Worker End (ms): Min: 114527552.2, Avg: 114527552.2, Max: 114527552.3, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 20.9 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 19.1 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27392.0M) Survivors: 288.0M->288.0M Heap: 8893.7M(46144.0M)->6877.7M(46144.0M)]
+Heap after GC invocations=5521 (full 809):
+ garbage-first heap   total 47251456K, used 7042794K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 688360K, capacity 782009K, committed 782080K, reserved 782336K
+}
+ [Times: user=2.88 sys=0.01, real=0.20 secs] 
+2021-08-25T11:30:36.584+0800: 114527.573: Total time for which application threads were stopped: 0.2148938 seconds, Stopping threads took: 0.0003841 seconds
+2021-08-25T11:30:37.590+0800: 114528.580: Total time for which application threads were stopped: 0.0060045 seconds, Stopping threads took: 0.0003819 seconds
+2021-08-25T11:30:39.597+0800: 114530.586: Total time for which application threads were stopped: 0.0061429 seconds, Stopping threads took: 0.0004074 seconds
+2021-08-25T11:30:40.603+0800: 114531.592: Total time for which application threads were stopped: 0.0060422 seconds, Stopping threads took: 0.0004087 seconds
+{Heap before GC invocations=5521 (full 809):
+ garbage-first heap   total 47251456K, used 21165802K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 441 young (14450688K), 9 survivors (294912K)
+ Metaspace       used 1792713K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:30:46.132+0800: 114537.121: [GC pause (Metadata GC Threshold) (young) (initial-mark)
+Desired survivor size 1828716544 bytes, new threshold 15 (max 15)
+- age   1:  103094200 bytes,  103094200 total
+- age   2:   91285696 bytes,  194379896 total
+, 0.3900467 secs]
+   [Parallel Time: 348.2 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114537211.3, Avg: 114537211.4, Max: 114537211.5, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 248.0, Avg: 248.2, Max: 248.4, Diff: 0.3, Sum: 3970.8]
+      [Update RS (ms): Min: 0.2, Avg: 2.3, Max: 3.6, Diff: 3.3, Sum: 36.3]
+         [Processed Buffers: Min: 1, Avg: 25.2, Max: 118, Diff: 117, Sum: 403]
+      [Scan RS (ms): Min: 0.0, Avg: 0.1, Max: 0.2, Diff: 0.2, Sum: 1.7]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 6.1, Avg: 7.4, Max: 9.4, Diff: 3.3, Sum: 118.1]
+      [Termination (ms): Min: 0.0, Avg: 0.1, Max: 0.3, Diff: 0.3, Sum: 1.7]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.1, Sum: 0.6]
+      [GC Worker Total (ms): Min: 258.0, Avg: 258.1, Max: 258.2, Diff: 0.2, Sum: 4129.1]
+      [GC Worker End (ms): Min: 114537469.5, Avg: 114537469.5, Max: 114537469.5, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.7 ms]
+   [Other: 41.1 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 38.6 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.0 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.6 ms]
+   [Eden: 13824.0M(27392.0M)->0.0B(1664.0M) Survivors: 288.0M->640.0M Heap: 20681.4M(46144.0M)->7228.7M(46144.0M)]
+Heap after GC invocations=5522 (full 809):
+ garbage-first heap   total 47251456K, used 7402228K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 20 young (655360K), 20 survivors (655360K)
+ Metaspace       used 1792713K, capacity 2096960K, committed 2096960K, reserved 2097152K
+}
+ [Times: user=2.91 sys=0.00, real=0.39 secs] 
+{Heap before GC invocations=5522 (full 809):
+ garbage-first heap   total 47251456K, used 7402228K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 20 young (655360K), 20 survivors (655360K)
+ Metaspace       used 1792713K, capacity 2096960K, committed 2096960K, reserved 2097152K
+2021-08-25T11:30:46.522+0800: 114537.511: [GC concurrent-root-region-scan-start]
+2021-08-25T11:30:46.522+0800: 114537.511: [Full GC (Metadata GC Threshold) 2021-08-25T11:30:46.613+0800: 114537.602: [GC concurrent-root-region-scan-end, 0.0908364 secs]
+2021-08-25T11:30:46.613+0800: 114537.602: [GC concurrent-mark-start]
+ 7228M->6596M(46144M), 3.5745839 secs]
+   [Eden: 0.0B(1664.0M)->0.0B(2304.0M) Survivors: 640.0M->0.0B Heap: 7228.7M(46144.0M)->6596.3M(46144.0M)], [Metaspace: 1792713K->291513K(698368K)]
+Heap after GC invocations=5523 (full 810):
+ garbage-first heap   total 47251456K, used 6754635K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 0 young (0K), 0 survivors (0K)
+ Metaspace       used 291513K, capacity 309484K, committed 698176K, reserved 698368K
+}
+ [Times: user=3.92 sys=0.15, real=3.58 secs] 
+2021-08-25T11:30:50.097+0800: 114541.086: Total time for which application threads were stopped: 3.9714805 seconds, Stopping threads took: 0.0003596 seconds
+2021-08-25T11:30:50.103+0800: 114541.092: Total time for which application threads were stopped: 0.0059189 seconds, Stopping threads took: 0.0002822 seconds
+2021-08-25T11:30:50.103+0800: 114541.092: [GC concurrent-mark-abort]
+2021-08-25T11:30:50.109+0800: 114541.098: Total time for which application threads were stopped: 0.0056423 seconds, Stopping threads took: 0.0002705 seconds
+2021-08-25T11:30:51.115+0800: 114542.104: Total time for which application threads were stopped: 0.0061395 seconds, Stopping threads took: 0.0003912 seconds
+{Heap before GC invocations=5523 (full 810):
+ garbage-first heap   total 47251456K, used 9113931K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 0 survivors (0K)
+ Metaspace       used 449534K, capacity 497639K, committed 698176K, reserved 698368K
+2021-08-25T11:30:51.536+0800: 114542.525: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 1 (max 15)
+- age   1:  311004352 bytes,  311004352 total
+- age   2:   29361960 bytes,  340366312 total
+- age   3:   45866104 bytes,  386232416 total
+, 0.1241025 secs]
+   [Parallel Time: 102.7 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114542526.3, Avg: 114542526.4, Max: 114542526.4, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.2, Avg: 8.4, Max: 101.6, Diff: 100.5, Sum: 133.7]
+      [Update RS (ms): Min: 0.0, Avg: 1.0, Max: 2.6, Diff: 2.6, Sum: 16.3]
+         [Processed Buffers: Min: 0, Avg: 23.2, Max: 90, Diff: 90, Sum: 371]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 3.9, Max: 5.6, Diff: 5.6, Sum: 61.8]
+      [Termination (ms): Min: 0.0, Avg: 88.4, Max: 95.2, Diff: 95.2, Sum: 1414.7]
+         [Termination Attempts: Min: 1, Avg: 1.8, Max: 2, Diff: 1, Sum: 29]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.2]
+      [GC Worker Total (ms): Min: 101.6, Avg: 101.7, Max: 102.6, Diff: 1.0, Sum: 1626.9]
+      [GC Worker End (ms): Min: 114542628.0, Avg: 114542628.1, Max: 114542628.9, Diff: 0.9]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 21.2 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 19.2 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.1 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.1 ms]
+   [Eden: 2304.0M(2304.0M)->0.0B(2016.0M) Survivors: 0.0B->288.0M Heap: 8900.3M(46144.0M)->6884.3M(46144.0M)]
+Heap after GC invocations=5524 (full 810):
+ garbage-first heap   total 47251456K, used 7049563K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 449534K, capacity 497639K, committed 698176K, reserved 698368K
+}
+ [Times: user=1.57 sys=0.00, real=0.12 secs] 
+2021-08-25T11:30:51.661+0800: 114542.650: Total time for which application threads were stopped: 0.1306554 seconds, Stopping threads took: 0.0003964 seconds
+2021-08-25T11:30:52.667+0800: 114543.656: Total time for which application threads were stopped: 0.0060662 seconds, Stopping threads took: 0.0003872 seconds
+{Heap before GC invocations=5524 (full 810):
+ garbage-first heap   total 47251456K, used 9113947K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 72 young (2359296K), 9 survivors (294912K)
+ Metaspace       used 598920K, capacity 675513K, committed 698176K, reserved 698368K
+2021-08-25T11:30:52.934+0800: 114543.923: [GC pause (G1 Evacuation Pause) (young)
+Desired survivor size 150994944 bytes, new threshold 15 (max 15)
+- age   1:  135209032 bytes,  135209032 total
+, 0.1921532 secs]
+   [Parallel Time: 171.1 ms, GC Workers: 16]
+      [GC Worker Start (ms): Min: 114543923.9, Avg: 114543923.9, Max: 114543924.0, Diff: 0.1]
+      [Ext Root Scanning (ms): Min: 1.1, Avg: 12.3, Max: 170.9, Diff: 169.8, Sum: 196.1]
+      [Update RS (ms): Min: 0.0, Avg: 0.8, Max: 2.0, Diff: 2.0, Sum: 13.2]
+         [Processed Buffers: Min: 0, Avg: 19.1, Max: 69, Diff: 69, Sum: 305]
+      [Scan RS (ms): Min: 0.0, Avg: 0.0, Max: 0.2, Diff: 0.2, Sum: 0.5]
+      [Code Root Scanning (ms): Min: 0.0, Avg: 0.0, Max: 0.0, Diff: 0.0, Sum: 0.0]
+      [Object Copy (ms): Min: 0.0, Avg: 6.7, Max: 8.3, Diff: 8.3, Sum: 108.0]
+      [Termination (ms): Min: 0.0, Avg: 151.0, Max: 161.2, Diff: 161.2, Sum: 2416.2]
+         [Termination Attempts: Min: 1, Avg: 1.0, Max: 1, Diff: 0, Sum: 16]
+      [GC Worker Other (ms): Min: 0.0, Avg: 0.0, Max: 0.1, Diff: 0.0, Sum: 0.4]
+      [GC Worker Total (ms): Min: 170.8, Avg: 170.9, Max: 171.0, Diff: 0.2, Sum: 2734.3]
+      [GC Worker End (ms): Min: 114544094.8, Avg: 114544094.8, Max: 114544094.9, Diff: 0.1]
+   [Code Root Fixup: 0.0 ms]
+   [Code Root Purge: 0.0 ms]
+   [Clear CT: 0.2 ms]
+   [Other: 20.8 ms]
+      [Choose CSet: 0.0 ms]
+      [Ref Proc: 19.0 ms]
+      [Ref Enq: 0.2 ms]
+      [Redirty Cards: 0.3 ms]
+      [Humongous Register: 0.1 ms]
+      [Humongous Reclaim: 0.0 ms]
+      [Free CSet: 0.2 ms]
+   [Eden: 2016.0M(2016.0M)->0.0B(27392.0M) Survivors: 288.0M->288.0M Heap: 8900.3M(46144.0M)->6917.6M(46144.0M)]
+Heap after GC invocations=5525 (full 810):
+ garbage-first heap   total 47251456K, used 7083624K [0x00007fc120000000, 0x00007fc122002d10, 0x00007fcc64000000)
+  region size 32768K, 9 young (294912K), 9 survivors (294912K)
+ Metaspace       used 598920K, capacity 675513K, committed 698176K, reserved 698368K
+}
+ [Times: user=2.68 sys=0.01, real=0.20 secs] 
